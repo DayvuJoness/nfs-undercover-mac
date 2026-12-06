@@ -26,7 +26,6 @@
     r[3] = (tx1.sample(sm1, ((t[0].xyzw)).xy));
 @@REPLACE
     r[3] = (tx1.sample(sm1, ((t[0].xyzw)).xy));
-    const float3 hz_col = r[2].xyz; /* the fog colour, for the helicopter's haze below */
     const float hz_depth = dot(tx2.sample(sm2, t[0].xy), c[7]);
     if (r[1].y >= 0.999 && hz_depth >= 0.99999 && max(r[3].x, max(r[3].y, r[3].z)) < 0.004) {
         const float2 vuv = t[0].xy;
@@ -74,19 +73,10 @@
         r[3].xyz = sky;
     }
 @@END
-# Distance haze for the helicopter (2026-11-22; the person: holes, road strips and textures loading in the distance
-# while flying). The world streams around the car as seen from the road; from high up far more is in view than is
-# loaded. core.nfsu sets c20 (kit recomp_d3d9_ps_reg_set) while flying: x the haze amount (grows with height),
-# y/z the view distance where it starts/is full. Geometry (not sky, not the filled void) fades toward the game's own
-# fog colour by distance - c8.w / (depth + c8.x) is the view distance the shader itself fogs with (c5.z/c5.w its
-# start/end). c20 is zero when not flying: nothing changes.
-@@FIND
-    float4 col = oc[0];
-@@REPLACE
-    if (c[20].x > 0.0 && hz_depth < 0.9999) {
-        const float hz_dist = c[8].w / (hz_depth + c[8].x);
-        const float hz = c[20].x * smoothstep(c[20].y, c[20].z, abs(hz_dist));
-        oc[0].xyz = mix(oc[0].xyz, hz_col, hz);
-    }
-    float4 col = oc[0];
-@@END
+# The helicopter's distance haze (2026-11-22) was a third block here, driven by c20, which core.nfsu set only while
+# the helicopter flew. Release 1.2.x has no helicopter (Police Career is cut), so c20 was never set and the block read
+# whatever the game's previous pixel shaders had left in that register (D3D9 constants are shared state): a haze
+# amount of any size toward the fog colour. Above 1 the mix overshoots - the picture became a negative around the fog
+# colour (with Undercover Redux's brighter light: the cars in the garage, the whole world in a race); below 1 it
+# washed the picture out for a while. Found 2026-12-06 by bisecting the shader patches on the garage (dist/pics/31,
+# 32). Taken out; the old block is in git history (release 1.2.0).

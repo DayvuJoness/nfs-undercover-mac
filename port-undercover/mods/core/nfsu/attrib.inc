@@ -256,21 +256,41 @@ typedef struct {
     VltEdit *e;
     int n, cap;
     int skipped_cmds;
-    int left_out;        /* edits of collections in vlt_left_out */
+    int repeats;         /* earlier edits of a field the script sets again later (vlt_drop_repeats) */
     int on;              /* applied last pass */
 } VltScript;
-/* Collections no script is applied to (2026-12-06, release 1.2.1). zone_visual_style/fe is the car menus' scene
- * style (Машины, garage, car lot). Undercover Redux's 24 edits of it (sun colour 2/2/-/2 and intensity 1.2, ambient,
- * fog, specular, sky rotation...) made every car there flicker to a colour negative about once a second (the person's
- * screenshots, dist/pics/31; reproduced in 10-capture runs of the garage on a copy of their profile). Bisected on the
- * live game: Redux off - steady; Redux without its fe/charview edits - steady; Redux with only its sunandsky fe and
- * charview edits - steady; Redux with its 24 zone_visual_style/fe edits - negative in 9 of 10 captures; either half
- * of those 24 (the 4 sun edits, the other 20) - steady. Not the add-on car data (old GLOBALB put back: still
- * flickers), not Redux's InGameA.bun (put back: still flickers), not the order of its repeated edits (last value
- * only: still flickers). The rest of Redux's parameters (world zones, sky styles, cameras, post effects) apply. */
-static int vlt_left_out(const char *cls, const char *coll) {
-    return !strcmp(cls, "zone_visual_style") && !strcmp(coll, "fe");
+/* A script that sets one field several times (2026-12-06, release 1.2.2): VltEd applies the lines once, to a file, so
+ * only the last value of each field is the mod's. The pass below re-applies a script every 2 s, and wrote every value
+ * in order each time, so for a moment each pass the game saw the earlier ones: Redux's UCPO sets 101 fields twice or
+ * more (24 of them in zone_visual_style/default, the race scene: e.g. a colour 2 before its final value), Revamped
+ * Pursuits 1222 (pursuit levels). The person saw the race picture switch to a slightly washed-out look and back,
+ * and with it flashes. Only the last edit of each (class, collection, field, element, member) is kept; a resize_field
+ * stays where it is (the updates after it are the ones kept). */
+static int vlt_drop_repeats(VltScript *s) {
+    int w = 0, dropped = 0;
+    for (int i = 0; i < s->n; ++i) {
+        const VltEdit *e = &s->e[i];
+        int later = 0;
+        if (!e->resize)
+            for (int j = i + 1; j < s->n && !later; ++j) {
+                const VltEdit *x = &s->e[j];
+                later = !x->resize && x->field == e->field && x->coll == e->coll && x->cls == e->cls &&
+                        x->index == e->index && !strcmp(x->member, e->member);
+            }
+        if (later) {
+            ++dropped;
+            continue;
+        }
+        if (w != i)
+            s->e[w] = s->e[i];
+        ++w;
+    }
+    s->n = w;
+    return dropped;
 }
+/* (Release 1.2.1 left out Redux's 24 edits of zone_visual_style/fe here, for the garage cars that flickered to a
+ * negative. 1.2.2 found the real cause in the haze shader patch - 961f166f1ae442c4.patch's helicopter haze read a stale
+ * register - so Redux applies in full again.) */
 typedef struct {
     uint32_t addr, size;
     uint8_t orig[16], want[16];
@@ -341,10 +361,6 @@ static void vlt_load(const PopModApi *api) {
             }
             if (k < 5)
                 continue;
-            if (vlt_left_out(a[1], a[2])) {
-                ++s->left_out;
-                continue;
-            }
             if (s->n == s->cap) {
                 s->cap = s->cap ? s->cap * 2 : 1024;
                 s->e = (VltEdit *)realloc(s->e, sizeof(VltEdit) * (size_t)s->cap);
@@ -374,11 +390,12 @@ static void vlt_load(const PopModApi *api) {
             }
         }
         fclose(f);
+        s->repeats = vlt_drop_repeats(s);
         char l[400];
         snprintf(l, sizeof l,
-                 "core.nfsu: vlt script %s: %d edits (%d other commands left out, %d edits of collections the port "
-                 "leaves alone) for setting %s",
-                 eq + 1, s->n, s->skipped_cmds, s->left_out, s->setting);
+                 "core.nfsu: vlt script %s: %d edits (%d other commands left out, %d earlier values of a field set again "
+                 "later) for setting %s",
+                 eq + 1, s->n, s->skipped_cmds, s->repeats, s->setting);
         api->log(api, l);
         ++g_vlt_n;
     }
@@ -669,6 +686,11 @@ static void vlt_pass(const PopModApi *api) {
     if (at && t - at < 2000000000LL)
         return;
     at = t;
+    /* 2026-12-06: when a script goes off, every remembered write is put back (one list for all scripts) and the
+     * others were applied again only on the next pass - 2 s or more of the game's own values (15 s in the person's
+     * race, with F10 open). Now the pass runs once more at once, so the scripts still on are back in the same pass. */
+    int again = 0;
+pass:
     for (int si = 0; si < g_vlt_n; ++si) {
         VltScript *s = &g_vlt[si];
         int64_t on = 1;
@@ -695,6 +717,10 @@ static void vlt_pass(const PopModApi *api) {
                 for (int sj = 0; sj < g_vlt_n; ++sj)
                     g_vlt[sj].on = 0; /* the others are applied again next pass */
                 api->log(api, "core.nfsu: vlt script switched off: its values put back");
+                if (!again) {
+                    again = 1;
+                    goto pass;
+                }
             }
             continue;
         }

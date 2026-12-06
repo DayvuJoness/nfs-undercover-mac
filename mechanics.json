@@ -206,10 +206,16 @@
    "source": "port kit/cmake/Translate.cmake (used when present)"
   },
   {
-   "name": "Redux edits left out",
+   "name": "repeated script values",
    "group": "mods",
-   "value": "zone_visual_style/fe (24 edits)",
-   "source": "port mods/core/nfsu/attrib.inc vlt_left_out, release 1.2.1 (garage cars flickered to a colour negative)"
+   "value": "only the last value of each field is applied (Redux 101 fields, Revamped Pursuits 1222)",
+   "source": "port mods/core/nfsu/attrib.inc vlt_drop_repeats, release 1.2.2"
+  },
+  {
+   "name": "helicopter haze block",
+   "group": "mods",
+   "value": "removed from 961f166f1ae442c4.patch (read a stale pixel register c20)",
+   "source": "port mods/core/nfsu/shaders/961f166f1ae442c4.patch, release 1.2.2 (negative / washed-out picture)"
   }
  ]
 }

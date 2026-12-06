@@ -67,10 +67,19 @@ launch.c without the texture packs/file overlays/slot hooks, package.py copies o
 analyses only nfs.exe and its DLLs. Kept: Redux's parameters script ("Redux: parameters"), Revamped Pursuits, Hard
 Drivers, the Photorealistic look (port shaders) and Extra Options (port code).
 
-## Release 1.2.1 (2026-12-06): garage cars no longer flicker to a negative
-The person saw every stock car in Машины / Гараж switch between its colours and a colour negative. Reproduced on a
-copy of their profile (10 screen captures 0.25 s apart on the garage screen) and bisected on the live game:
-Redux off - steady; Redux's 24 edits of `zone_visual_style fe` (the car menus' scene style) - negative in 9 of 10
-captures; any part of Redux without them - steady; restoring the old add-on car data or Redux's InGameA.bun did not
-help. core.nfsu (attrib.inc `vlt_left_out`) now skips that collection when it reads a script; the rest of Redux's
-parameters still apply and its file is unchanged (its SHA-256 is still checked in step 6).
+## Release 1.2.2 (2026-12-06): no more negative or washed-out picture
+The person saw cars in the Cars / Garage screen (1.2.0) and later the whole world in a race (1.2.1) flicker to a colour
+negative, and the race picture turn slightly washed-out and back. Bisected on the garage (reproducible on a copy of
+their profile, 10-30 screen captures per run): HDR scene off or the port's shader patches off - steady; of the patches
+only 961f166f1ae442c4.patch (the fog and haze pass) matters, and within it the helicopter's distance haze. That block
+mixed the scene toward the fog colour by pixel register c20, which core.nfsu set only while the helicopter flew; 1.2.x
+has no helicopter, so the shader read whatever earlier shaders had left in c20 (D3D9 constants are shared). Above 1
+the mix overshoots into a negative around the fog colour (Undercover Redux's brighter light made that common); below
+1 it washed the picture out. The block is removed: with Redux in full, 60 of 60 garage captures normal.
+1.2.1's workaround (skipping Redux's 24 zone_visual_style/fe edits) is undone: Redux applies in full again.
+
+Also in 1.2.2: core.nfsu re-applies the mods' VltEd scripts every 2 s and wrote every line in order, so a field set
+several times passed through its earlier values each time (Redux's UCPO sets 101 fields more than once, Revamped
+Pursuits 1222); now only the last value of each field is kept (attrib.inc vlt_drop_repeats), the state VltEd itself
+leaves. And when one script is switched off in F10 (all remembered values are put back), the scripts still on are
+applied again in the same pass instead of 2 s or more later.
