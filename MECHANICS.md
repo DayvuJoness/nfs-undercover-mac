@@ -66,3 +66,11 @@ NFSU_GAME_ASSET_MODS 0 (their hooks and passes are not installed), game.toml wit
 launch.c without the texture packs/file overlays/slot hooks, package.py copies only the five scripts, setup.py step 4
 analyses only nfs.exe and its DLLs. Kept: Redux's parameters script ("Redux: parameters"), Revamped Pursuits, Hard
 Drivers, the Photorealistic look (port shaders) and Extra Options (port code).
+
+## Release 1.2.1 (2026-12-06): garage cars no longer flicker to a negative
+The person saw every stock car in Машины / Гараж switch between its colours and a colour negative. Reproduced on a
+copy of their profile (10 screen captures 0.25 s apart on the garage screen) and bisected on the live game:
+Redux off - steady; Redux's 24 edits of `zone_visual_style fe` (the car menus' scene style) - negative in 9 of 10
+captures; any part of Redux without them - steady; restoring the old add-on car data or Redux's InGameA.bun did not
+help. core.nfsu (attrib.inc `vlt_left_out`) now skips that collection when it reads a script; the rest of Redux's
+parameters still apply and its file is unchanged (its SHA-256 is still checked in step 6).

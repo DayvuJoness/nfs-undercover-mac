@@ -256,8 +256,21 @@ typedef struct {
     VltEdit *e;
     int n, cap;
     int skipped_cmds;
+    int left_out;        /* edits of collections in vlt_left_out */
     int on;              /* applied last pass */
 } VltScript;
+/* Collections no script is applied to (2026-12-06, release 1.2.1). zone_visual_style/fe is the car menus' scene
+ * style (Машины, garage, car lot). Undercover Redux's 24 edits of it (sun colour 2/2/-/2 and intensity 1.2, ambient,
+ * fog, specular, sky rotation...) made every car there flicker to a colour negative about once a second (the person's
+ * screenshots, dist/pics/31; reproduced in 10-capture runs of the garage on a copy of their profile). Bisected on the
+ * live game: Redux off - steady; Redux without its fe/charview edits - steady; Redux with only its sunandsky fe and
+ * charview edits - steady; Redux with its 24 zone_visual_style/fe edits - negative in 9 of 10 captures; either half
+ * of those 24 (the 4 sun edits, the other 20) - steady. Not the add-on car data (old GLOBALB put back: still
+ * flickers), not Redux's InGameA.bun (put back: still flickers), not the order of its repeated edits (last value
+ * only: still flickers). The rest of Redux's parameters (world zones, sky styles, cameras, post effects) apply. */
+static int vlt_left_out(const char *cls, const char *coll) {
+    return !strcmp(cls, "zone_visual_style") && !strcmp(coll, "fe");
+}
 typedef struct {
     uint32_t addr, size;
     uint8_t orig[16], want[16];
@@ -328,6 +341,10 @@ static void vlt_load(const PopModApi *api) {
             }
             if (k < 5)
                 continue;
+            if (vlt_left_out(a[1], a[2])) {
+                ++s->left_out;
+                continue;
+            }
             if (s->n == s->cap) {
                 s->cap = s->cap ? s->cap * 2 : 1024;
                 s->e = (VltEdit *)realloc(s->e, sizeof(VltEdit) * (size_t)s->cap);
@@ -358,8 +375,10 @@ static void vlt_load(const PopModApi *api) {
         }
         fclose(f);
         char l[400];
-        snprintf(l, sizeof l, "core.nfsu: vlt script %s: %d edits (%d other commands left out) for setting %s", eq + 1,
-                 s->n, s->skipped_cmds, s->setting);
+        snprintf(l, sizeof l,
+                 "core.nfsu: vlt script %s: %d edits (%d other commands left out, %d edits of collections the port "
+                 "leaves alone) for setting %s",
+                 eq + 1, s->n, s->skipped_cmds, s->left_out, s->setting);
         api->log(api, l);
         ++g_vlt_n;
     }

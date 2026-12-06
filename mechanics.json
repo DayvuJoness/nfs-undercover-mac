@@ -204,6 +204,12 @@
    "group": "build",
    "value": "build/pgo/game.profdata (2026-11-17)",
    "source": "port kit/cmake/Translate.cmake (used when present)"
+  },
+  {
+   "name": "Redux edits left out",
+   "group": "mods",
+   "value": "zone_visual_style/fe (24 edits)",
+   "source": "port mods/core/nfsu/attrib.inc vlt_left_out, release 1.2.1 (garage cars flickered to a colour negative)"
   }
  ]
 }

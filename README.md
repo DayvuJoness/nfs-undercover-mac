@@ -83,7 +83,7 @@ port reproduces in its own code:
 
 | Mod | Author | What is included |
 |---|---|---|
-| Undercover Redux: parameters | Miscellaneous | its VltEd script (cameras, glow, physics values) |
+| Undercover Redux: parameters | Miscellaneous | its VltEd script (cameras, glow, physics values); since 1.2.1 without its 24 values for the car menus' scene (`zone_visual_style fe`), which made cars in the garage flicker to a colour negative on this port |
 | Revamped Pursuits | Splash45 | its VltEd script (Vanilla, Cop Performance variant) |
 | Hard Drivers | Wurf | its three VltEd scripts (Easy, Normal, Hard) |
 | Photorealistic look | Miscellaneous | its colour grading, redone in the port's shaders (no files of the mod) |
