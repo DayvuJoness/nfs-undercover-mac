@@ -1,0 +1,3 @@
+# The settings mods are kept byte for byte: their SHA-256s are listed in payload/mods_to_add.sha256 and checked by the
+# setup (step 6), so git must not change their line endings.
+payload/mods_to_add/** -text
