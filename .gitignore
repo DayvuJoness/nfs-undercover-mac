@@ -1,0 +1,11 @@
+/target/
+/dist/
+/shots/
+/payload/source.tar.gz
+/payload/source.tar.gz.new
+/port-source-carbon/
+/project/
+/project_err/
+/NEXT-PROJECT-PROMPT.md
+.DS_Store
+__pycache__/

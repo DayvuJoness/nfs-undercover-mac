@@ -1,0 +1,10 @@
+Vlted 4.6 is required for installation of scripts.
+
+Installation:
+1. Open Vlted and open the file tab, then click Open and find the Undercover folder directory then click Ok.
+2. Folders are now shown at the left, click File Tab again but this time highlight it on Import then select Modscript.
+3. Find the modscript you want according to the version you want to install and click Open.
+4. Click Install, make sure to read them incase they have info. Tick them if needed.
+5. Once it's finished, click File Tab again and Save. Your game is ready to use the mod.
+
+Mod made by Splash45, Nfsmods.xyz 2020

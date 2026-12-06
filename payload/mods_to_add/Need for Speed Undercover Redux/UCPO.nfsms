@@ -1,0 +1,683 @@
+update_field camerainfo bumper STIFFNESS[0] 0.5
+update_field camerainfo bumper STIFFNESS[1] 0.5
+update_field camerainfo close ANGLE[1] 0
+update_field camerainfo close FOV[0] 78
+update_field camerainfo close HEIGHT[1] 1.7
+update_field camerainfo close STIFFNESS[0] 0.5
+update_field camerainfo close STIFFNESS[1] 0.5
+update_field camerainfo far FOV[0] 90
+update_field camerainfo far LAG[0] -5.436
+update_field camerainfo far STIFFNESS[0] 0.5
+update_field camerainfo far STIFFNESS[1] 0.5
+update_field camerainfo hood STIFFNESS[0] 0.98
+update_field camerainfo hood STIFFNESS[1] 0.96
+update_field postfx default BloomFactor Y 0
+update_field postfx default BloomFactor X 0.3
+update_field postfx default AtmosphericStreakFreq 0
+update_field postfx default AtmosphericStreakMaxSpeed 0
+update_field postfx default AtmosphericStreakMinSpeed 0
+update_field rigidbodyspecs default SLEEP_VELOCITY 2
+update_field rigidbodyspecs fragment SLEEP_VELOCITY 2
+update_field rigidbodyspecs default DRAG X 0.5
+update_field rigidbodyspecs default DRAG Y 0.5
+update_field rigidbodyspecs default DRAG Z 0.5
+update_field rigidbodyspecs default DRAG X 0
+update_field postfx default FacePixelationScale 0.5
+update_field rigidbodyspecs carriercars SLEEP_VELOCITY 2
+update_field sunandsky charview BloomIntensity 0.3
+update_field sunandsky charview ShadowSoftness 4.5
+update_field sunandsky default ShadowSoftness 10
+update_field sunandsky charview ShadowSoftness 10
+update_field sunandsky sky_style_14 ShadowSoftness 10.06
+update_field shader_parameters org_foliage ambient_occlusion_bias 6.3
+update_field shader_parameters org_foliage ambient_occlusion_intensity 8.4
+update_field shader_parameters org_scrub ambient_occlusion_bias 6.23
+update_field shader_parameters org_scrub ambient_occlusion_intensity 8.2
+update_field shader_parameters GenerateFarclip ambient_occlusion_bias 8.5
+update_field visuallookeffect speedbreaker contrast 0.5
+update_field visuallookeffect speedbreaker blur_minimum 1.5
+update_field visuallookeffect speedbreaker contrast 1.2
+update_field visuallookeffect speedbreaker desaturation 0.1
+update_field visuallookeffect speedbreaker contrast 0.9
+update_field zone_visual_style default BloomIntensity 0.2
+update_field zone_visual_style default BloomExponent 4
+update_field zone_visual_style default RoadReflectionLightingPower 0.2
+update_field zone_visual_style default RoadReflectionLightingPower 1
+update_field sunandsky charview FogColour X 0.7628205
+update_field sunandsky charview FogColour Y 0.8689271
+update_field sunandsky charview FogColour Z 1
+update_field sunandsky charview VisibleLongitude 63.8
+update_field sunandsky default FogEnd 800
+update_field sunandsky default FogExponent 0.9
+update_field sunandsky default FogFalloffPs2 0.65
+update_field sunandsky default FogMixAmount 0.5
+update_field sunandsky default RoadSpecularSize 1.5
+update_field sunandsky default ShadowMixAmount 1
+update_field sunandsky default SpecularColour X 1
+update_field sunandsky default SpecularColour Y 1
+update_field sunandsky default SpecularColour Z 1
+update_field sunandsky default SpecularColour W 1
+update_field sunandsky default SpecularIntensity 1.5
+update_field sunandsky default SpecularSize 80
+update_field sunandsky fe AmbientColour X 0.11
+update_field sunandsky fe AmbientColour Y 0.11
+update_field sunandsky fe AmbientColour Z 0.11
+update_field sunandsky fe BloomIntensity 0.6
+update_field sunandsky fe FogColour X 0.61
+update_field sunandsky fe FogColour Y 0.8362
+update_field sunandsky fe FogEnd 1000
+update_field sunandsky fe FogExponent 0.8
+update_field sunandsky fe FogMixAmount 0.75
+update_field sunandsky fe SpecularColour X 0.88
+update_field sunandsky fe SpecularColour Y 0.9573684
+update_field sunandsky fe SpecularColour Z 1
+update_field sunandsky fe SpecularIntensity 1.8
+update_field sunandsky fe SpecularSize 5.5
+update_field sunandsky sky_style_01 AmbientColour X 0.1375
+update_field sunandsky sky_style_01 AmbientColour Y 0.196
+update_field sunandsky sky_style_01 AmbientColour Z 0.25
+update_field sunandsky sky_style_01 BloomIntensity 0.8
+update_field sunandsky sky_style_01 CarAmbientSaturation 0.3
+update_field sunandsky sky_style_01 FogColour X 0.698718
+update_field sunandsky sky_style_01 FogColour Y 0.6428277
+update_field sunandsky sky_style_01 FogColour Z 0.5729487
+update_field sunandsky sky_style_01 FogEnd 1000
+update_field sunandsky sky_style_01 FogExponent 0.4
+update_field sunandsky sky_style_01 SpecularColour Y 0.8564103
+update_field sunandsky sky_style_01 SpecularColour Z 0.6410257
+update_field sunandsky sky_style_02 AmbientColour X 0.2746205
+update_field sunandsky sky_style_02 AmbientColour Y 0.2673077
+update_field sunandsky sky_style_02 AmbientColour Z 0.3
+update_field sunandsky sky_style_02 BloomIntensity 0.34
+update_field sunandsky sky_style_02 FogColour X 0.5
+update_field sunandsky sky_style_02 FogColour Y 0.445
+update_field sunandsky sky_style_02 FogColour Z 0.3942307
+update_field sunandsky sky_style_02 FogEnd 800
+update_field sunandsky sky_style_02 FogExponent 0.5
+update_field sunandsky sky_style_02 FogMixAmount 0.55
+update_field sunandsky sky_style_02 SpecularColour X 1
+update_field sunandsky sky_style_02 SpecularColour Y 0.8776
+update_field sunandsky sky_style_02 SpecularColour Z 0.64
+update_field sunandsky sky_style_02 SpecularIntensity 2
+update_field sunandsky sky_style_01 SpecularIntensity 1.7
+update_field sunandsky sky_style_03 FogExponent 0.5
+update_field sunandsky sky_style_05 AmbientColour X 0.21
+update_field sunandsky sky_style_05 AmbientColour Y 0.2467106
+update_field sunandsky sky_style_05 AmbientColour Z 0.3
+update_field sunandsky sky_style_05 BloomIntensity 0.41
+update_field sunandsky sky_style_05 FogExponent 0.65
+update_field sunandsky sky_style_05 FogFalloffPs2 0.65
+update_field sunandsky sky_style_06 AmbientColour X 0.1746795
+update_field sunandsky sky_style_06 AmbientColour Y 0.2083755
+update_field sunandsky sky_style_06 AmbientColour Z 0.25
+update_field sunandsky sky_style_06 BloomIntensity 0.4
+update_field sunandsky sky_style_06 CarAmbientSaturation 0.6
+update_field sunandsky sky_style_06 FogColour X 0.3653847
+update_field sunandsky sky_style_06 FogColour Y 0.4150642
+update_field sunandsky sky_style_06 FogColour Z 0.4871795
+update_field sunandsky sky_style_06 FogExponent 0.75
+update_field sunandsky sky_style_06 FogMixAmount 0.7
+update_field sunandsky sky_style_06 RoadSpecularSize 0.15
+update_field sunandsky sky_style_06 SpecularIntensity 1.3
+update_field sunandsky sky_style_07 AmbientColour X 0.2548077
+update_field sunandsky sky_style_07 AmbientColour Y 0.2894529
+update_field sunandsky sky_style_07 AmbientColour Z 0.3397436
+update_field sunandsky sky_style_07 BloomIntensity 0.7
+update_field sunandsky sky_style_07 CarAmbientSaturation 0.61
+update_field sunandsky sky_style_07 FogColour X 0.3483332
+update_field sunandsky sky_style_07 FogColour Y 0.35625
+update_field sunandsky sky_style_07 FogColour Z 0.38
+update_field sunandsky sky_style_07 FogExponent 0.55
+update_field sunandsky sky_style_07 RoadSpecularSize 0.2
+update_field sunandsky sky_style_07 SkyDomeStyle 8
+update_field sunandsky sky_style_07 SpecularIntensity 1.56
+update_field sunandsky sky_style_08 FogExponent 0.55
+update_field sunandsky sky_style_09 FogExponent 0.55
+update_field sunandsky sky_style_10 FogExponent 0.65
+update_field sunandsky sky_style_11 AmbientColour X 0.24
+update_field sunandsky sky_style_11 AmbientColour Y 0.208416
+update_field sunandsky sky_style_11 AmbientColour Z 0.2064
+update_field sunandsky sky_style_11 CarAmbientSaturation 0.7
+update_field sunandsky sky_style_12 FogExponent 0.65
+update_field sunandsky sky_style_12 BloomIntensity 0.25
+update_field sunandsky sky_style_12 AmbientColour X 0.2
+update_field sunandsky sky_style_12 AmbientColour Y 0.223
+update_field sunandsky sky_style_12 AmbientColour Z 0.25
+update_field sunandsky sky_style_13 AmbientColour X 0.19
+update_field sunandsky sky_style_13 AmbientColour Y 0.194
+update_field sunandsky sky_style_13 AmbientColour Z 0.2
+update_field sunandsky sky_style_13 BloomIntensity 0.25
+update_field sunandsky sky_style_13 FogColour X 0.48
+update_field sunandsky sky_style_13 FogColour Y 0.43104
+update_field sunandsky sky_style_13 FogColour Z 0.336
+update_field sunandsky sky_style_13 FogExponent 0.7
+update_field sunandsky sky_style_13 SpecularIntensity 1.6
+update_field sunandsky sky_style_14 AmbientColour X 0.143
+update_field sunandsky sky_style_14 AmbientColour Y 0.18766
+update_field sunandsky sky_style_14 AmbientColour Z 0.22
+update_field sunandsky sky_style_14 BloomIntensity 1
+update_field sunandsky sky_style_14 CarAmbientSaturation 0.8
+update_field sunandsky sky_style_14 FogColour X 0.28
+update_field sunandsky sky_style_14 FogColour Y 0.3352
+update_field sunandsky sky_style_14 FogColour Z 0.4
+update_field sunandsky sky_style_14 FogEnd 1000
+update_field sunandsky sky_style_14 FogExponent 0.7
+update_field sunandsky sky_style_14 FogFalloffPs2 0.65
+update_field sunandsky sky_style_14 FogFalloffYPs2 1.35
+update_field sunandsky sky_style_14 FogMixAmount 0.75
+update_field sunandsky sky_style_14 FogStart 10
+update_field sunandsky sky_style_14 RoadSpecularSize 0.03
+update_field sunandsky sky_style_14 SpecularIntensity 1.4
+update_field sunandsky sky_style_15 AmbientColour X 0.1275
+update_field sunandsky sky_style_15 AmbientColour Y 0.15725
+update_field sunandsky sky_style_15 AmbientColour Z 0.17
+update_field sunandsky sky_style_15 BloomIntensity 1.2
+update_field sunandsky sky_style_15 FogColour X 0.1898
+update_field sunandsky sky_style_15 FogColour Y 0.23894
+update_field sunandsky sky_style_15 FogColour Z 0.26
+update_field sunandsky sky_style_15 FogEnd 1000
+update_field sunandsky sky_style_15 FogExponent 0.7
+update_field sunandsky sky_style_15 FogFalloffPs2 0.65
+update_field sunandsky sky_style_15 FogFalloffYPs2 1.35
+update_field sunandsky sky_style_15 FogMixAmount 0.7
+update_field sunandsky sky_style_15 SpecularIntensity 1
+update_field shader_parameters org_scrub debug_ambient_occlusion 1
+update_field shader_parameters org_foliage debug_ambient_occlusion 1
+update_field shader_parameters org_scrub ambient_intensity 100.8
+update_field shader_parameters org_foliage ambient_intensity 100.3
+update_field shader_parameters org_foliage ambient_intensity 1.3
+update_field shader_parameters org_scrub ambient_intensity 0.8
+update_field shader_parameters org_foliage debug_ambient_occlusion 0
+update_field shader_parameters org_scrub debug_ambient_occlusion 0
+update_field shader_distance_fx default distance_contrast_start_dist 145
+update_field shader_distance_fx default distance_contrast_end_dist 110
+update_field zone_visual_style default BloomExponent 3
+update_field zone_visual_style default BloomRecoveryScale 2.2
+update_field zone_visual_style default RoadReflectionIntensity 0.8
+update_field zone_visual_style default ToneMappingSaturation 0.4
+update_field zone_visual_style default ToneMappingContrast 1
+update_field zone_visual_style fe BloomExponent 4
+update_field zone_visual_style fe BloomIntensity 0.7
+update_field zone_visual_style l8_c3_scenery BloomIntensity 0.4
+update_field zone_visual_style l8_d_scenery BloomExponent 1.5
+update_field zone_visual_style l8_d_scenery BloomIntensity 0.5
+update_field zone_visual_style l8_d_scenery ToneMappingContrast 1
+update_field zone_visual_style l8_d_scenery ToneMappingSaturation 0.5
+update_field zone_visual_style l8_b BloomExponent 1.5
+update_field zone_visual_style l8_b BloomIntensity 0.3
+update_field zone_visual_style l8_b ToneMappingSaturation 0.5
+update_field zone_visual_style l8_b ToneMappingContrast 1
+update_field zone_visual_style l8_a BloomIntensity 0.3
+update_field zone_visual_style l8_a ToneMappingSaturation 0.7
+update_field zone_visual_style l8_a ToneMappingContrast 1
+update_field sunandsky default AmbientColour X 0.1000986
+update_field sunandsky default AmbientColour Y 0.1350956
+update_field sunandsky default AmbientColour Z 0.1858974
+update_field sunandsky default BloomIntensity 0.8
+update_field sunandsky default BloomThreshold 0.2
+update_field sunandsky default FogColour X 0.7628205
+update_field sunandsky default FogColour Y 0.8689271
+update_field sunandsky default FogColour Z 1
+update_field sunandsky default FogFalloffYPs2 1.35
+update_field sunandsky default ShadowSoftness 1.5
+update_field sunandsky default SunColour X 1
+update_field sunandsky default SunColour Y 0.9490196
+update_field sunandsky default SunColour Z 0.9019608
+update_field sunandsky default SunIntensity 1
+update_field sunandsky default SunLongitude 55
+update_field sunandsky default VisibleLongitude 200.3
+update_field sunandsky fe SunColour X 0.85
+update_field sunandsky fe SunColour Y 0.937
+update_field sunandsky fe SunColour Z 1
+update_field sunandsky fe SunLongitude 77.3
+update_field sunandsky fe VisibleLongitude 200.3
+update_field sunandsky 0x223af878 VisibleLongitude 200.3
+update_field sunandsky 0x237c6b65 VisibleLongitude 200.6
+update_field sunandsky 0x28b541c3 VisibleLongitude 200.2
+update_field sunandsky 0x588e0756 VisibleLongitude 200.1
+update_field sunandsky 0x97ef76c9 VisibleLongitude 200.7
+update_field sunandsky 0xd61af1dc VisibleLongitude 200.1
+update_field sunandsky 0xd6a6c458 VisibleLongitude 200.7
+update_field sunandsky 0x14207e24 VisibleLongitude 200.6
+update_field sunandsky 0x49621b1f VisibleLongitude 200.2
+update_field sunandsky 0x88dd5d73 VisibleLongitude 200.3
+update_field sunandsky 0xd07f8743 VisibleLongitude 200.3
+update_field sunandsky sky_style_01 FogMixAmount 0.25
+update_field sunandsky sky_style_01 SunColour Y 0.78
+update_field sunandsky sky_style_01 SunColour Z 0.45
+update_field sunandsky sky_style_01 SunIntensity 1.05
+update_field sunandsky sky_style_01 SunLongitude 66.3
+update_field sunandsky sky_style_01 TreesHector 0.3
+update_field sunandsky sky_style_01 VisibleLongitude 200.4
+update_field sunandsky sky_style_02 SunColour Y 0.7936867
+update_field sunandsky sky_style_02 SunColour Z 0.44
+update_field sunandsky sky_style_02 SunIntensity 1.25
+update_field sunandsky sky_style_02 SunLongitude 73.8
+update_field sunandsky sky_style_02 VisibleLongitude 200.8
+update_field sunandsky sky_style_03 VisibleLongitude 200.7
+update_field sunandsky sky_style_04 FogColour X 0.3814103
+update_field sunandsky sky_style_04 FogColour Y 0.4344634
+update_field sunandsky sky_style_04 FogExponent 0.8
+update_field sunandsky sky_style_04 SunColour Y 0.9490196
+update_field sunandsky sky_style_04 SunColour Z 0.9019608
+update_field sunandsky sky_style_04 VisibleLongitude 200.3
+update_field sunandsky sky_style_05 FogColour Y 0.48412
+update_field sunandsky sky_style_05 FogColour Z 0.442
+update_field sunandsky sky_style_05 FogFalloffYPs2 1.35
+update_field sunandsky sky_style_05 FogStart 0
+update_field sunandsky sky_style_05 SunColour X 1
+update_field sunandsky sky_style_05 SunColour Y 0.862
+update_field sunandsky sky_style_05 SunColour Z 0.7
+update_field sunandsky sky_style_05 SunIntensity 1.11
+update_field sunandsky sky_style_05 SunLongitude 72
+update_field sunandsky sky_style_05 VisibleLongitude 200.3
+update_field sunandsky sky_style_06 AmbientColour X 0.225
+update_field sunandsky sky_style_06 AmbientColour Y 0.255
+update_field sunandsky sky_style_06 AmbientColour Z 0.3
+update_field sunandsky sky_style_06 BloomIntensity 0.31
+update_field sunandsky sky_style_06 CarAmbientSaturation 0.5
+update_field sunandsky sky_style_06 FogColour X 0.5036539
+update_field sunandsky sky_style_06 FogColour Y 0.5192308
+update_field sunandsky sky_style_06 FogColour Z 0.5069332
+update_field sunandsky sky_style_06 FogExponent 0.85
+update_field sunandsky sky_style_06 FogMixAmount 0.6
+update_field sunandsky sky_style_06 Overcast False
+update_field sunandsky sky_style_06 RoadSpecularSize 0.01
+update_field sunandsky sky_style_06 SpecularIntensity 1.4
+update_field sunandsky sky_style_06 VisibleLongitude 200
+update_field sunandsky sky_style_07 AmbientColour X 0.1746795
+update_field sunandsky sky_style_07 AmbientColour Y 0.2083755
+update_field sunandsky sky_style_07 AmbientColour Z 0.25
+update_field sunandsky sky_style_07 BloomIntensity 0.4
+update_field sunandsky sky_style_07 CarAmbientSaturation 0.6
+update_field sunandsky sky_style_07 FogColour X 0.3653847
+update_field sunandsky sky_style_07 FogColour Y 0.4150642
+update_field sunandsky sky_style_07 FogColour Z 0.4871795
+update_field sunandsky sky_style_07 FogExponent 0.75
+update_field sunandsky sky_style_07 RoadSpecularSize 0.15
+update_field sunandsky sky_style_07 SpecularIntensity 1.3
+update_field sunandsky sky_style_07 VisibleLongitude 200.5
+update_field sunandsky sky_style_08 VisibleLongitude 200.7
+update_field sunandsky sky_style_09 VisibleLongitude 200
+update_field sunandsky sky_style_10 VisibleLongitude 200.5
+update_field sunandsky sky_style_11 FogExponent 0.55
+update_field sunandsky sky_style_11 TreesHector 0.6
+update_field sunandsky sky_style_11 VisibleLongitude 200
+update_field sunandsky sky_style_12 FogColour X 0.2800001
+update_field sunandsky sky_style_12 FogColour Y 0.3164001
+update_field sunandsky sky_style_12 FogColour Z 0.35
+update_field sunandsky sky_style_12 SpecularColour X 0.9
+update_field sunandsky sky_style_12 SpecularColour Y 0.7596
+update_field sunandsky sky_style_12 SpecularColour Z 0.63
+update_field sunandsky sky_style_12 SpecularColour W 1
+update_field sunandsky sky_style_12 SunColour Y 0.648
+update_field sunandsky sky_style_12 SunColour Z 0.45
+update_field sunandsky sky_style_12 SunIntensity 0.71
+update_field sunandsky sky_style_12 SunLongitude 65
+update_field sunandsky sky_style_12 VisibleLongitude 200.6
+update_field sunandsky sky_style_13 FogStart 5
+update_field sunandsky sky_style_13 SpecularColour X 0.974359
+update_field sunandsky sky_style_13 SpecularColour Y 0.8461539
+update_field sunandsky sky_style_13 SpecularColour Z 0.5846154
+update_field sunandsky sky_style_13 SunColour X 1
+update_field sunandsky sky_style_13 SunColour Y 0.864
+update_field sunandsky sky_style_13 SunColour Z 0.6
+update_field sunandsky sky_style_13 SunIntensity 0.9
+update_field sunandsky sky_style_13 SunLongitude 65
+update_field sunandsky sky_style_13 VisibleLongitude 200.3
+update_field sunandsky sky_style_14 ShadowSoftness 12.06
+update_field sunandsky sky_style_14 SpecularColour X 0.7
+update_field sunandsky sky_style_14 SpecularColour Y 0.6328
+update_field sunandsky sky_style_14 SpecularColour Z 0.532
+update_field sunandsky sky_style_14 SpecularSize 65
+update_field sunandsky sky_style_14 SunColour Y 0.74
+update_field sunandsky sky_style_14 SunColour Z 0.5
+update_field sunandsky sky_style_14 SunIntensity 0.72
+update_field sunandsky sky_style_14 SunLongitude 73.8
+update_field sunandsky sky_style_14 TreesHector 0.3
+update_field sunandsky sky_style_14 VisibleLongitude 200.3
+update_field sunandsky sky_style_15 SunColour X 0.95
+update_field sunandsky sky_style_15 SunColour Y 0.985
+update_field sunandsky sky_style_15 SunColour Z 1
+update_field sunandsky sky_style_15 SunIntensity 0.8
+update_field sunandsky sky_style_15 SunLongitude 73.8
+update_field sunandsky sky_style_15 VisibleLongitude 200
+update_field postfx default InTheZone_ComplimentaryCarColourAmount 0.1
+update_field postfx default BloomFactor X 0.3
+update_field postfx default BloomFactor Y 0.1
+update_field zone_visual_style default ColourCube 0x00000008
+update_field zone_visual_style default SkyDomeRotation 15
+update_field zone_visual_style default SunLatitude 10
+update_field zone_visual_style default AmbientColour X 0.1
+update_field zone_visual_style default AmbientColour Y 0.2
+update_field zone_visual_style default AmbientColour Z 0.3
+update_field zone_visual_style default BloomIntensity 0.3
+update_field zone_visual_style default BloomExponent 3.1
+update_field zone_visual_style default BloomRecoveryBias 0
+update_field zone_visual_style default BloomRecoveryScale 0
+update_field zone_visual_style default BloomThreshold 0
+update_field zone_visual_style default FogColour X 1
+update_field zone_visual_style default FogColour Y 1
+update_field zone_visual_style default FogColour Z 1
+update_field zone_visual_style default FogColourFar X 1
+update_field zone_visual_style default FogColourFar Z 1
+update_field zone_visual_style default FogColourFar W 1
+update_field zone_visual_style default FogFar 2000
+update_field zone_visual_style default FogNear 0
+update_field zone_visual_style default RoadReflectionIntensity 1
+update_field zone_visual_style default SHColour X 1
+update_field zone_visual_style default SHColour Y 1
+update_field zone_visual_style default SHColour Z 1
+update_field zone_visual_style default SunColour X 2
+update_field zone_visual_style default SunColour Y 2
+update_field zone_visual_style default SunColour Z 2
+update_field zone_visual_style default SunColour W 2
+update_field zone_visual_style default SunHazeSize 150
+update_field zone_visual_style default SunIntensity 1
+update_field zone_visual_style default SunOcclusionResponseRate 0
+update_field zone_visual_style default ToneMappingContrast 1.15
+update_field zone_visual_style default ToneMappingSaturation 0.44
+update_field zone_visual_style default VisibleLongitude 78.8
+update_field zone_visual_style default SunIntensity 1.05
+update_field zone_visual_style default SunColour X 1
+update_field zone_visual_style default SunColour Y 0.78
+update_field zone_visual_style default SunColour Z 0.45
+update_field zone_visual_style default SunColour W 1
+update_field zone_visual_style default SpecularColour X 1
+update_field zone_visual_style default SpecularColour Y 0.8564103
+update_field zone_visual_style default SpecularColour Z 0.6410257
+update_field zone_visual_style default FogColour X 0.698718
+update_field zone_visual_style default FogColour Y 0.6428277
+update_field zone_visual_style default FogColour Z 0.5729487
+update_field zone_visual_style default AmbientColour X 0.1375
+update_field zone_visual_style default AmbientColour Y 0.196
+update_field zone_visual_style default AmbientColour Z 0.25
+update_field zone_visual_style fe SkyDomeRotation 10
+update_field zone_visual_style fe SunLatitude 10
+update_field zone_visual_style fe AmbientColour X 2
+update_field zone_visual_style fe AmbientColour Y 2
+update_field zone_visual_style fe AmbientColour Z 2
+update_field zone_visual_style fe AmbientColour W 2
+update_field zone_visual_style fe BloomExponent 3.1
+update_field zone_visual_style fe BloomIntensity 0.1
+update_field zone_visual_style fe FogColour X 1
+update_field zone_visual_style fe FogColour Y 1
+update_field zone_visual_style fe FogColour Z 1
+update_field zone_visual_style fe FogColourFar X 1
+update_field zone_visual_style fe FogColourFar Y 1
+update_field zone_visual_style fe FogColourFar Z 1
+update_field zone_visual_style fe FogExponent 1.1
+update_field zone_visual_style fe FogFar 800
+update_field zone_visual_style fe SunColour X 2
+update_field zone_visual_style fe SunColour Y 2
+update_field zone_visual_style fe SunColour W 2
+update_field zone_visual_style fe SunIntensity 1.2
+update_field zone_visual_style fe AmbientColour X 0.2548077
+update_field zone_visual_style fe AmbientColour Y 0.2894529
+update_field zone_visual_style fe AmbientColour Z 0.3397436
+update_field zone_visual_style fe AmbientColour W 1
+update_field zone_visual_style fe FogColour X 0.3483332
+update_field zone_visual_style fe FogColour Y 0.35625
+update_field zone_visual_style fe FogColour Z 0.38
+update_field zone_visual_style fe SpecularColour X 0.9679487
+update_field zone_visual_style fe SpecularColour Y 0.9475382
+update_field zone_visual_style fe SpecularColour Z 0.9059007
+update_field zone_visual_style fe VisibleLongitude 92
+update_field zone_visual_style l8_a SkyDomeRotation 18
+update_field zone_visual_style l8_a SunLatitude 12.2
+update_field zone_visual_style l8_a AmbientColour X 0.1
+update_field zone_visual_style l8_a AmbientColour Y 0.2
+update_field zone_visual_style l8_a AmbientColour Z 0.3
+update_field zone_visual_style l8_a AmbientColour W 3
+update_field zone_visual_style l8_a BloomExponent 3.1
+update_field zone_visual_style l8_a BloomRecoveryBias 0
+update_field zone_visual_style l8_a BloomRecoveryScale 0
+update_field zone_visual_style l8_a BloomThreshold 0
+update_field zone_visual_style l8_a ColourCube 0x00000008
+update_field zone_visual_style l8_a FogColour X 1
+update_field zone_visual_style l8_a FogColour Y 1
+update_field zone_visual_style l8_a FogColour Z 1
+update_field zone_visual_style l8_a FogColourFar X 1
+update_field zone_visual_style l8_a FogColourFar Y 1
+update_field zone_visual_style l8_a FogColourFar Z 1
+update_field zone_visual_style l8_a FogFar 2000
+update_field zone_visual_style l8_a FogNear 0
+update_field zone_visual_style l8_a SHColour Y 1
+update_field zone_visual_style l8_a SHColour Z 1
+update_field zone_visual_style l8_a SunColour X 2
+update_field zone_visual_style l8_a SunColour Y 2
+update_field zone_visual_style l8_a SunColour Z 2
+update_field zone_visual_style l8_a SunColour W 2
+update_field zone_visual_style l8_a SunHazeColour X 0
+update_field zone_visual_style l8_a SunHazeColour Y 0
+update_field zone_visual_style l8_a SunHazeColour Z 0
+update_field zone_visual_style l8_a SunHazeColour W 0
+update_field zone_visual_style l8_a SunHazeDistanceBias 0
+update_field zone_visual_style l8_a SunHazeSize 100000
+update_field zone_visual_style l8_a SunIntensity 1
+update_field zone_visual_style l8_a SunLongitude 60
+update_field zone_visual_style l8_a SunOcclusionResponseRate 0
+update_field zone_visual_style l8_a ToneMappingContrast 0
+update_field zone_visual_style l8_a ToneMappingSaturation 0
+update_field zone_visual_style l8_a AmbientColour X 0.175
+update_field zone_visual_style l8_a AmbientColour Y 0.2055922
+update_field zone_visual_style l8_a AmbientColour Z 0.25
+update_field zone_visual_style l8_a AmbientColour W 1
+update_field zone_visual_style l8_a FogColour X 0.3814103
+update_field zone_visual_style l8_a FogColour Y 0.4344634
+update_field zone_visual_style l8_a FogColour Z 0.5
+update_field zone_visual_style l8_a FogColour W 0
+update_field zone_visual_style l8_a SpecularColour X 1
+update_field zone_visual_style l8_a SpecularColour Y 0.9811066
+update_field zone_visual_style l8_a SpecularColour Z 0.9102564
+update_field zone_visual_style l8_a SunColour X 1
+update_field zone_visual_style l8_a SunColour Y 0.9490196
+update_field zone_visual_style l8_a SunColour Z 0.9019608
+update_field zone_visual_style l8_a SunColour W 1
+update_field zone_visual_style l8_b VisibleLongitude 99.1
+update_field zone_visual_style l8_b SkyDomeRotation 22
+update_field zone_visual_style l8_b SunLatitude 13
+update_field zone_visual_style l8_b AmbientColour X 0.1
+update_field zone_visual_style l8_b AmbientColour Y 0.2
+update_field zone_visual_style l8_b AmbientColour Z 0.3
+update_field zone_visual_style l8_b BloomExponent 3.1
+update_field zone_visual_style l8_b BloomRecoveryBias 0
+update_field zone_visual_style l8_b BloomRecoveryScale 0
+update_field zone_visual_style l8_b BloomThreshold 0
+update_field zone_visual_style l8_b ColourCube 0x00000008
+update_field zone_visual_style l8_b FogColour X 1
+update_field zone_visual_style l8_b FogColour Y 1
+update_field zone_visual_style l8_b FogColour Z 1
+update_field zone_visual_style l8_b FogColour W 1
+update_field zone_visual_style l8_b FogColourFar X 1
+update_field zone_visual_style l8_b FogColourFar Y 1
+update_field zone_visual_style l8_b FogColourFar Z 1
+update_field zone_visual_style l8_b FogColourFar W 1
+update_field zone_visual_style l8_b FogExponent 1.1
+update_field zone_visual_style l8_b FogFar 2000
+update_field zone_visual_style l8_b FogNear 0
+update_field zone_visual_style l8_b RoadReflectionIntensity 1.44
+update_field zone_visual_style l8_b RoadReflectionLighting 0.24
+update_field zone_visual_style l8_b RoadReflectionLightingPower 1
+update_field zone_visual_style l8_b SHColour Y 1
+update_field zone_visual_style l8_b SHColour Z 1
+update_field zone_visual_style l8_b SunColour X 2
+update_field zone_visual_style l8_b SunColour Y 2
+update_field zone_visual_style l8_b SunColour Z 2
+update_field zone_visual_style l8_b SunColour W 2
+update_field zone_visual_style l8_b SunIntensity 1
+update_field zone_visual_style l8_b SunLongitude 60
+update_field zone_visual_style l8_b SunOcclusionResponseRate 0
+update_field zone_visual_style l8_b ToneMappingContrast 1.2
+update_field zone_visual_style l8_b ToneMappingSaturation 0.8
+update_field zone_visual_style l8_b AmbientColour X 0.21
+update_field zone_visual_style l8_b AmbientColour Y 0.2467106
+update_field zone_visual_style l8_b AmbientColour Z 0.3
+update_field zone_visual_style l8_b FogColour X 0.52
+update_field zone_visual_style l8_b FogColour Y 0.48412
+update_field zone_visual_style l8_b FogColour Z 0.442
+update_field zone_visual_style l8_b SpecularColour X 1
+update_field zone_visual_style l8_b SpecularColour Y 0.9184211
+update_field zone_visual_style l8_b SpecularColour Z 0.8
+update_field zone_visual_style l8_b SunColour X 1
+update_field zone_visual_style l8_b SunColour Y 0.862
+update_field zone_visual_style l8_b SunColour Z 0.7
+update_field zone_visual_style l8_b SunColour W 1
+update_field zone_visual_style l8_b SunIntensity 1.11
+update_field zone_visual_style l8_b SunLongitude 72
+update_field zone_visual_style fe FogFar 8000
+update_field zone_visual_style default FogFar 1000
+update_field zone_visual_style default SpecularColour X 0.9935898
+update_field zone_visual_style default SpecularColour Y 0.9118801
+update_field zone_visual_style default SpecularColour Z 0.7451923
+update_field zone_visual_style default BloomIntensity 0.3
+update_field zone_visual_style default BloomRecoveryBias 0
+update_field zone_visual_style default BloomRecoveryScale 0
+update_field zone_visual_style default BloomThreshold 0
+update_field zone_visual_style l8_c_scenery SkyDomeRotation 2
+update_field zone_visual_style l8_c_scenery SunLatitude 10
+update_field zone_visual_style l8_c_scenery BloomIntensity 0.3
+update_field zone_visual_style l8_c_scenery AmbientColour X 0.175
+update_field zone_visual_style l8_c_scenery AmbientColour Y 0.205
+update_field zone_visual_style l8_c_scenery AmbientColour Z 0.25
+update_field zone_visual_style l8_c_scenery SunColour X 1
+update_field zone_visual_style l8_c_scenery SunColour Y 0.6953441
+update_field zone_visual_style l8_c_scenery SunColour Z 0.4615384
+update_field zone_visual_style l8_c_scenery SunColour W 1
+update_field zone_visual_style l8_c_scenery2 SkyDomeRotation 2
+update_field zone_visual_style l8_c_scenery2 SunLatitude 10
+update_field zone_visual_style l8_c_scenery_causeway2 SkyDomeRotation 2
+update_field zone_visual_style l8_c_scenery_causeway2 SunLatitude 10
+update_field zone_visual_style l8_c_scenery_causeway3 SkyDomeRotation 2
+update_field zone_visual_style l8_c_scenery_causeway3 SunLatitude 10
+update_field zone_visual_style l8_c_scenery_causeway3 FogNear 5
+update_field zone_visual_style l8_c_scenery_causeway SkyDomeRotation 0
+update_field zone_visual_style l8_c_scenery_causeway SunLatitude 10.5
+update_field zone_visual_style audition SkyDomeRotation 0
+update_field zone_visual_style audition SunLatitude 10.5
+update_field zone_visual_style l8_c2_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_c2_scenery SunLatitude 10
+update_field zone_visual_style l8_c2_scenery AmbientColour X 0.143
+update_field zone_visual_style l8_c2_scenery AmbientColour Y 0.18766
+update_field zone_visual_style l8_c2_scenery AmbientColour Z 0.22
+update_field zone_visual_style l8_c3_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_c3_scenery SunLatitude 11
+update_field zone_visual_style l8_c3_scenery BloomIntensity 0.1
+update_field zone_visual_style l8_c3_scenery SunIntensity 1.1
+update_field zone_visual_style l8_c3_scenery SunLongitude 72
+update_field zone_visual_style l8_c3_scenery AmbientColour X 0.175
+update_field zone_visual_style l8_c3_scenery AmbientColour Y 0.205
+update_field zone_visual_style l8_c3_scenery AmbientColour Z 0.25
+update_field zone_visual_style l8_d_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d_scenery SunLatitude 10
+update_field zone_visual_style l8_d_scenery BloomExponent 3.11
+update_field zone_visual_style l8_d_scenery BloomIntensity 0.3
+update_field zone_visual_style l8_d_scenery ColourCube 0x00000008
+update_field zone_visual_style l8_d_scenery AmbientColour X 0.27
+update_field zone_visual_style l8_d_scenery AmbientColour Y 0.2801999
+update_field zone_visual_style l8_d_scenery AmbientColour Z 0.3
+update_field zone_visual_style l8_d_scenery FogColour X 0.432
+update_field zone_visual_style l8_d_scenery FogColour Y 0.4446
+update_field zone_visual_style l8_d_scenery FogColour Z 0.45
+update_field zone_visual_style l8_d_scenery FogColour W 1
+update_field zone_visual_style l8_d_scenery SunColour Y 0.9799258
+update_field zone_visual_style l8_d_scenery SunColour Z 0.9551282
+update_field zone_visual_style l8_d_scenery SunIntensity 1
+update_field zone_visual_style l8_d_scenery ToneMappingContrast 1.1
+update_field zone_visual_style l8_d_scenery ToneMappingSaturation 0.6
+update_field zone_visual_style l8_d_scenery VisibleLongitude 77
+update_field zone_visual_style l8_d2_scenery ColourCube 0x00000008
+update_field zone_visual_style l8_d2_scenery BloomIntensity 0.3
+update_field zone_visual_style l8_d2_scenery AmbientColour X 0.143
+update_field zone_visual_style l8_d2_scenery AmbientColour Y 0.18766
+update_field zone_visual_style l8_d2_scenery AmbientColour Z 0.22
+update_field zone_visual_style l8_d2_scenery FogColour X 0.28
+update_field zone_visual_style l8_d2_scenery FogColour Y 0.3352
+update_field zone_visual_style l8_d2_scenery FogColour Z 0.4
+update_field zone_visual_style l8_d2_scenery FogColour W 1
+update_field zone_visual_style l8_d2_scenery SunColour Y 0.74
+update_field zone_visual_style l8_d2_scenery SunColour Z 0.5
+update_field zone_visual_style l8_d2_scenery FogNear 0
+update_field zone_visual_style l8_d2_scenery SunIntensity 1
+update_field zone_visual_style l8_d2_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d2_scenery SunLatitude 10
+update_field zone_visual_style l8_d3_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d3_scenery SunLatitude 10
+update_field zone_visual_style l8_d3_scenery ColourCube 0x00000008
+update_field zone_visual_style l8_d3_scenery FogColour X 0.28
+update_field zone_visual_style l8_d3_scenery FogColour Y 0.3352
+update_field zone_visual_style l8_d3_scenery FogColour Z 0.4
+update_field zone_visual_style l8_d3_scenery FogColour W 1
+update_field zone_visual_style l8_d3_scenery FogColourFar X 0.28
+update_field zone_visual_style l8_d3_scenery FogColourFar Y 0.3352
+update_field zone_visual_style l8_d3_scenery FogColourFar Z 0.4
+update_field zone_visual_style l8_d3_scenery FogFar 2000
+update_field zone_visual_style l8_d4_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d4_scenery SunLatitude 10
+update_field zone_visual_style l8_d4_scenery FogFar 2000
+update_field zone_visual_style l8_d4_scenery FogColour X 0.28
+update_field zone_visual_style l8_d4_scenery FogColour Y 0.3352
+update_field zone_visual_style l8_d4_scenery FogColour Z 0.4
+update_field zone_visual_style l8_d4_scenery FogColour W 1
+update_field zone_visual_style l8_d4_scenery FogColourFar X 0.28
+update_field zone_visual_style l8_d4_scenery FogColourFar Y 0.3352
+update_field zone_visual_style l8_d4_scenery FogColourFar Z 0.4
+update_field zone_visual_style l8_d5_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d5_scenery SunLatitude 10
+update_field zone_visual_style l8_d6_scenery RoadReflectionIntensity 2
+update_field zone_visual_style l8_d6_scenery SunLatitude 10
+update_field zone_visual_style l8_d6_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d7_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_d7_scenery SunLatitude 10
+update_field zone_visual_style l8_d7_scenery ColourCube 0x00000008
+update_field zone_visual_style l8_d7_scenery FogColour X 0.272
+update_field zone_visual_style l8_d7_scenery FogColour Y 0.5820798
+update_field zone_visual_style l8_d7_scenery FogColour Z 0.68
+update_field zone_visual_style l8_d7_scenery FogColour W 1
+update_field zone_visual_style l8_interstate3_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_interstate3_scenery SunLatitude 11
+update_field zone_visual_style l8_interstate3_scenery AmbientColour X 0.1
+update_field zone_visual_style l8_interstate3_scenery AmbientColour Y 0.2
+update_field zone_visual_style l8_interstate3_scenery AmbientColour Z 0.3
+update_field zone_visual_style l8_interstate3_scenery BloomIntensity 0.3
+update_field zone_visual_style l8_interstate3_scenery FogColour X 0.272
+update_field zone_visual_style l8_interstate3_scenery FogColour Y 0.5820798
+update_field zone_visual_style l8_interstate3_scenery FogColour Z 0.68
+update_field zone_visual_style l8_interstate3_scenery FogColour W 1
+update_field zone_visual_style l8_interstate3_scenery FogFar 2000
+update_field zone_visual_style l8_interstate3_scenery FogNear 0
+update_field zone_visual_style l8_interstate3_scenery SunColour X 2
+update_field zone_visual_style l8_interstate3_scenery SunColour Y 2
+update_field zone_visual_style l8_interstate3_scenery SunColour Z 2
+update_field zone_visual_style l8_interstate3_scenery SunColour W 2
+update_field zone_visual_style l8_interstate3_scenery SunIntensity 1
+update_field zone_visual_style l8_interstate3_scenery SunLongitude 60
+update_field zone_visual_style l8_interstate3_scenery VisibleLongitude 77
+update_field zone_visual_style l8_interstate_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_interstate_scenery SunLatitude 11
+update_field zone_visual_style l8_interstate2_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_interstate2_scenery SunLatitude 11
+update_field zone_visual_style l8_interstate4_scenery SkyDomeRotation 0
+update_field zone_visual_style l8_interstate2_scenery BloomIntensity 0.3
+update_field zone_visual_style l8_interstate2_scenery ColourCube 0x00000008
+update_field zone_visual_style l8_interstate2_scenery SunLongitude 60
+update_field zone_visual_style l8_interstate2_scenery VisibleLongitude 77
+update_field zone_visual_style l8_interstate_scenery AmbientColour X 0.1
+update_field zone_visual_style l8_interstate_scenery AmbientColour Y 0.2
+update_field zone_visual_style l8_interstate_scenery AmbientColour Z 0.3
+update_field zone_visual_style l8_interstate_scenery BloomExponent 3.1
+update_field zone_visual_style l8_interstate_scenery BloomRecoveryBias 0
+update_field zone_visual_style l8_interstate_scenery ColourCube 0x00000008
+update_field zone_visual_style l8_interstate_scenery VisibleLongitude 77
+update_field postfx default BloomFactor X 0
+update_field postfx default BloomFactor Y 0
+update_field render_state_blend envmap_sky data 17 0
+update_field render_state_blend envmap_sky data 18 0
+update_field render_state_blend envmap_sky data 19 0
+update_field render_state_blend envmap_sky data 20 0
+update_field render_state_blend envmap_sky data 4 2
+update_field render_state_blend envmap_sky data 5 2
+update_field render_state_blend envmap_sky data 6 2
+update_field render_state_blend envmap_sky data 7 2
+update_field render_state_blend envmap_sky data 8 2
+update_field render_state_blend envmap_sky data 33 128

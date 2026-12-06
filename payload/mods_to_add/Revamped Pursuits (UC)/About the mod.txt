@@ -1,0 +1,118 @@
+Let's admit it. Cops in Undercover, even in higher heat levels, are pretty much a joke as they can be easily be evaded in matter of seconds. They're even worse than the vanilla cops of MW/Carbon in lower heat levels, so I decided to create this mod. It aims to enhance its pursuit system vastly Free Roam, Job missions, some Race Events and Cop Events. Difficulty is increased as you gain wheelman and heat level throughout the story so take note of that.
+
+You can install Wurf's Pursuit Events Overhaul if you find them too hard to complete.
+
+I advise backing up your GLOBAL folder before installing this, despite this mod having an uninstall script.
+
+Each compatibility contains 2 versions you can install:
+
+Vanilla:
+
+Racer Performance- vehicle performance swap implemented in the main script. You can read more on the changelog below on which cars are swapped.
+Cop Performance- default handling and performance for the cops. 
+
+If you wish to  switch between them, you can do so by simply Uninstalling the mod within its script and installing the other one.
+
+Reformed:
+
+Vanilla Cops Only (v5.1/6.0)  - like the title says, same cop lineup from the Vanilla Version.
+With Addon Cop Cars (v5.1 only)- adds Addon cops in the mix in each heat level for variety during pursuits.
+
+
+
+Features:
+-Faster response time upon starting a pursuit.
+-Aggressive A.I., especially in higher heat levels.
+-Longer fuel time for Air Support and longer duration of cooldown.
+-Pursuits will last much longer than usual before the cops call it off.
+-Modified spawnrates.
+-Increased cop patrols in the city.
+-Frequency of roadblocks and Spike strips increased
+and more!
+
+Heat Levels: (Free Roam)
+Note: The game depends highly on Wheelman level so expect each of them to be the max as you progress through the story.
+
+Vanilla Version:
+1: Civic Cruisers.
+2: Muscle Cruisers assisted by Civic Cruisers.
+3: GTR Units and Air Support assisted by Muscle Cruisers
+4: 911s, SUVs and Air Support
+5: 911s, GTRs, SUVs and Air Support
+
+Reformatted Version: (If +Addon cops is installed)
+
+1: Civic Cruisers and UC Cruisers
+2: Muscle Cruisers,UC Muscle cruisers & Light Rhinos
+3: GTR Units, Light Rhinos, UC Muscles & Air Support
+4: 911s, Heavy and Light Rhinos, Air Support
+5: 911s, Heavy Rhinos, GTRs, Air Support
+
+Vlted 4.6 is required for installing the mod.
+Mod tested in versions v1.0.0.1 (Steam/Retail) and v1.0.1.18.
+
+Known bugs:
+-In races, the amount of cops will be reduced due to game limitations.
+-May experience fps dips when using Addon version of reformatted, sometimes crash if pursuits are initiated multiple times in a row. Best to launch cop/job events upon loading the game.
+
+Changelog:
+1.4.5
+- simply reorganized some txt files and folders.
+
+1.4.3
+- Increased helicopter inactivity between flights.
+- Decreased cooldown time in higher heat levels and in job events.
+
+1.4.2
+- Added optional hotfix to players experiencing lack of Light Rhinos in pursuits.
+(Credits to Patas De Pavo for the bug report)
+
+1.4
+- Compatibility for Legsolo's Reformatted mod added (mostly for his Add-on cops)
+- Minor changes for the busted scenes (Both Versions)
+- Reworked cop lineup and some changes for Reformatted.
+- Decreased Helicopter Fuel time for better balancing.
+
+1.3
+- Improved Box-in tactics of cops, even at low heat levels.
+- They will no longer disperse when cornering you.
+- Tops speed of cop cars adjusted
+- Increased costs per infraction (higher than MW)
+
+1.2.5
+- Main script split into two versions; Racer Performance and Cop Performance.
+- No other additional changes for the script itself. Still uses the same values as previous updates
+
+1.2.2
+- Tweaks to their top speed.
+- Fixes made for the vehicle swap performance. (Thanks JackJohnson for letting me know)
+Note: Ignore the errors when updating the mod from 1.2 to v1.2.2. Also compatible for users still at v1.1
+
+1.2
+- Adjustments made to their reaction times.
+- Backup timer reduced in heat level 5, also applied in exclusive heat levels i.e. Cop missions.
+- Minor tweaks to their support values.
+- Swapped their performance values with ones from racer cars: (Credits to JackJohnson)
+Civic Cruiser: Shelby GT500
+Muscle Cruiser: Shelby GT500KR
+GTR Cruisers: Nissan GT-R R35(Racer Version)
+Porsche 911 Units: Carrera GT
+Rhino SUV: Corvette Z06
+
+1.1
+- Merged the install and uninstall script for the mod into one.
+- Minor fixes to some areas of the pursuits.
+- Roadblocks modified during cooldown mode.
+- Changes made to the support values.
+
+1.0
+- Initial Release
+
+Credits:
+nfsu360 for Vlted
+Neon and ElectroShark1999 for testing and feedback.
+JackJohnson for the performance swap for cop vehicles.
+Legsolo for the useful suggestions and insights.
+
+
+If you experience any issues with the mod, message me on NFSmods or find me thru Discord and DM me there. Splash45#7455       

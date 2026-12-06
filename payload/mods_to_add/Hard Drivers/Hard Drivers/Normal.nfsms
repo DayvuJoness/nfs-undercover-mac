@@ -1,0 +1,947 @@
+--------------Default Racers-------------------
+
+update_field glue default CatchupVsSkill MinX 2
+update_field glue default CatchupVsSkill MaxX 4.85
+update_field glue default CatchupVsSkill MinY 2
+update_field glue default CatchupVsSkill MaxY 4.85
+update_field glue default CatchupVsSkill GraphScale 0
+update_field glue default CheatVsSkill MinX 2
+update_field glue default CheatVsSkill MaxX 4.8
+update_field glue default CheatVsSkill MinY 2
+update_field glue default CheatVsSkill MaxY 4.8
+update_field glue default CheatVsSkill GraphScale 0
+update_field glue default SlowdownVsSkill MinX 1.5
+update_field glue default SlowdownVsSkill MaxX 4.85
+update_field glue default SlowdownVsSkill MinY 1.5
+update_field glue default SlowdownVsSkill MaxY 4.85
+update_field glue default SlowdownVsSkill GraphScale 0
+update_field glue default SpreadOverRace Easy_MinX 0
+update_field glue default SpreadOverRace Easy_MaxX 1
+update_field glue default SpreadOverRace Easy_MinY 0
+update_field glue default SpreadOverRace Easy_MaxY 1500
+update_field glue default SpreadOverRace Easy_GraphScale 0
+update_field glue default SpreadOverRace Hard_MinX 0
+update_field glue default SpreadOverRace Hard_MaxX 1
+update_field glue default SpreadOverRace Hard_MinY 0
+update_field glue default SpreadOverRace Hard_MaxY 1500
+update_field glue default SpreadOverRace Hard_GraphScale 0
+update_field glue default StrengthOverRace Easy_MinX 6
+update_field glue default StrengthOverRace Easy_MaxX 9
+update_field glue default StrengthOverRace Easy_MinY 6
+update_field glue default StrengthOverRace Easy_MaxY 9
+update_field glue default StrengthOverRace Easy_GraphScale 0
+update_field glue default StrengthOverRace Hard_MinX 6
+update_field glue default StrengthOverRace Hard_MaxX 9
+update_field glue default StrengthOverRace Hard_MinY 6
+update_field glue default StrengthOverRace Hard_MaxY 9
+update_field glue default StrengthOverRace Hard_GraphScale 0
+
+--------------HOLY RUBBERBAND!----------------------
+
+update_field aivehicle racers AccelerationMultiplier 3.5
+update_field aivehicle racers MAXIMUM_AI_SPEED 455
+update_field aivehicle racers TopSpeedMultiplier 2.4
+update_field gameplay basicrace CatchUpSkill 2.5
+
+--------------Challenge Series Support---------------- 
+                (I think.....)
+				
+update_field aivehicle challengeseries AccelerationMultiplier 3.5
+update_field aivehicle challengeseries MAXIMUM_AI_SPEED 455
+update_field aivehicle challengeseries TopSpeedMultiplier 2.4
+
+-------------------Outrun----------------------------
+
+update_field glue outrun CatchupVsSkill MinX 2.3
+update_field glue outrun CatchupVsSkill MaxX 5
+update_field glue outrun CatchupVsSkill MinY 2.3
+update_field glue outrun CatchupVsSkill MaxY 5
+update_field glue outrun CatchupVsSkill GraphScale 0
+update_field glue outrun CheatVsSkill MinX 2.5
+update_field glue outrun CheatVsSkill MaxX 5
+update_field glue outrun CheatVsSkill MinY 2.5
+update_field glue outrun CheatVsSkill MaxY 5
+update_field glue outrun CheatVsSkill GraphScale 0
+update_field glue outrun SlowdownVsSkill MinX 2
+update_field glue outrun SlowdownVsSkill MaxX 5.2
+update_field glue outrun SlowdownVsSkill MinY 2
+update_field glue outrun SlowdownVsSkill MaxY 5.2
+update_field glue outrun SlowdownVsSkill GraphScale 0
+update_field glue outrun SpreadOverRace Easy_MinX 0
+update_field glue outrun SpreadOverRace Easy_MaxX 1
+update_field glue outrun SpreadOverRace Easy_MinY 0
+update_field glue outrun SpreadOverRace Easy_MaxY 350
+update_field glue outrun SpreadOverRace Easy_GraphScale 0
+update_field glue outrun SpreadOverRace Hard_MinX 0
+update_field glue outrun SpreadOverRace Hard_MaxX 1
+update_field glue outrun SpreadOverRace Hard_MinY 0
+update_field glue outrun SpreadOverRace Hard_MaxY 350
+update_field glue outrun SpreadOverRace Hard_GraphScale 0
+update_field glue outrun StrengthOverRace Easy_MinX 7.2
+update_field glue outrun StrengthOverRace Easy_MaxX 9
+update_field glue outrun StrengthOverRace Easy_MinY 7.2
+update_field glue outrun StrengthOverRace Easy_MaxY 9
+update_field glue outrun StrengthOverRace Easy_GraphScale 0
+update_field glue outrun StrengthOverRace Hard_MinX 7.2
+update_field glue outrun StrengthOverRace Hard_MaxX 9
+update_field glue outrun StrengthOverRace Hard_MinY 7.2
+update_field glue outrun StrengthOverRace Hard_MaxY 9
+update_field glue outrun StrengthOverRace Hard_GraphScale 0
+
+-------------------Highway Battle----------------------
+
+update_field glue highwaybattle CatchupVsSkill MinX 1.25
+update_field glue highwaybattle CatchupVsSkill MinY 1.25
+update_field glue highwaybattle CatchupVsSkill MaxX 2.5
+update_field glue highwaybattle CatchupVsSkill MaxY 2.5
+update_field glue highwaybattle SlowdownVsSkill MinX 1.5
+update_field glue highwaybattle SlowdownVsSkill MaxX 3
+update_field glue highwaybattle SlowdownVsSkill MinY 1.5
+update_field glue highwaybattle SlowdownVsSkill MaxY 3
+update_field glue highwaybattle CheatVsSkill MinX 1.5
+update_field glue highwaybattle CheatVsSkill MaxX 3
+update_field glue highwaybattle CheatVsSkill MinY 1.5
+update_field glue highwaybattle CheatVsSkill MaxY 3
+update_field glue highwaybattle StrengthOverRace Easy_MinX 3
+update_field glue highwaybattle StrengthOverRace Easy_MaxX 6
+update_field glue highwaybattle StrengthOverRace Easy_MinY 3
+update_field glue highwaybattle StrengthOverRace Easy_MaxY 6
+update_field glue highwaybattle StrengthOverRace Hard_MinX 3
+update_field glue highwaybattle StrengthOverRace Hard_MaxX 6
+update_field glue highwaybattle StrengthOverRace Hard_MinY 3
+update_field glue highwaybattle StrengthOverRace Hard_MaxY 6
+
+-------------------Race Settings: Outrun----------------------
+
+update_field gameplay race_bin_career/E020 AIAccelMax 45
+update_field gameplay race_bin_career/E020 AIAccelMin 30
+update_field gameplay race_bin_career/E020 AIHandlingMax 55
+update_field gameplay race_bin_career/E020 AIHandlingMin 35
+update_field gameplay race_bin_career/E020 AISkillMax 75
+update_field gameplay race_bin_career/E020 AISkillMin 45
+update_field gameplay race_bin_career/E020 AISpeedMax 45
+update_field gameplay race_bin_career/E020 AISpeedMin 30
+
+update_field gameplay race_bin_career/E039 AIAccelMax 70
+update_field gameplay race_bin_career/E039 AIAccelMin 45
+update_field gameplay race_bin_career/E039 AIHandlingMax 75
+update_field gameplay race_bin_career/E039 AIHandlingMin 50
+update_field gameplay race_bin_career/E039 AISkillMax 85
+update_field gameplay race_bin_career/E039 AISkillMin 55
+update_field gameplay race_bin_career/E039 AISpeedMax 70
+update_field gameplay race_bin_career/E039 AISpeedMin 45
+
+update_field gameplay race_bin_career/E040 AIAccelMax 70
+update_field gameplay race_bin_career/E040 AIAccelMin 45
+update_field gameplay race_bin_career/E040 AIHandlingMax 75
+update_field gameplay race_bin_career/E040 AIHandlingMin 50
+update_field gameplay race_bin_career/E040 AISkillMax 90
+update_field gameplay race_bin_career/E040 AISkillMin 60
+update_field gameplay race_bin_career/E040 AISpeedMax 70
+update_field gameplay race_bin_career/E040 AISpeedMin 45
+
+update_field gameplay race_bin_career/E060 AIAccelMax 80
+update_field gameplay race_bin_career/E060 AIAccelMin 65
+update_field gameplay race_bin_career/E060 AIHandlingMax 85
+update_field gameplay race_bin_career/E060 AIHandlingMin 80
+update_field gameplay race_bin_career/E060 AISkillMax 90
+update_field gameplay race_bin_career/E060 AISkillMin 60
+update_field gameplay race_bin_career/E060 AISpeedMax 80
+update_field gameplay race_bin_career/E060 AISpeedMin 65
+
+update_field gameplay race_bin_career/E082 AIAccelMax 65
+update_field gameplay race_bin_career/E082 AIAccelMin 45
+update_field gameplay race_bin_career/E082 AIHandlingMax 75
+update_field gameplay race_bin_career/E082 AIHandlingMin 50
+update_field gameplay race_bin_career/E082 AISkillMax 80
+update_field gameplay race_bin_career/E082 AISkillMin 45
+update_field gameplay race_bin_career/E082 AISpeedMax 65
+update_field gameplay race_bin_career/E082 AISpeedMin 35
+
+update_field gameplay race_bin_career/E113 AIAccelMax 75
+update_field gameplay race_bin_career/E113 AIAccelMin 45
+update_field gameplay race_bin_career/E113 AIHandlingMax 80
+update_field gameplay race_bin_career/E113 AIHandlingMin 50
+update_field gameplay race_bin_career/E113 AISkillMax 75
+update_field gameplay race_bin_career/E113 AISkillMin 65
+update_field gameplay race_bin_career/E113 AISpeedMax 75
+update_field gameplay race_bin_career/E113 AISpeedMin 45
+
+update_field gameplay race_bin_career/E134 AIAccelMax 80
+update_field gameplay race_bin_career/E134 AIAccelMin 45
+update_field gameplay race_bin_career/E134 AIHandlingMax 85
+update_field gameplay race_bin_career/E134 AIHandlingMin 55
+update_field gameplay race_bin_career/E134 AISkillMax 70
+update_field gameplay race_bin_career/E134 AISkillMin 60
+update_field gameplay race_bin_career/E134 AISpeedMax 80
+update_field gameplay race_bin_career/E134 AISpeedMin 45
+
+update_field gameplay race_bin_career/E135 AIAccelMax 85
+update_field gameplay race_bin_career/E135 AIAccelMin 50
+update_field gameplay race_bin_career/E135 AIHandlingMax 85
+update_field gameplay race_bin_career/E135 AIHandlingMin 55
+update_field gameplay race_bin_career/E135 AISkillMax 75
+update_field gameplay race_bin_career/E135 AISkillMin 65
+update_field gameplay race_bin_career/E135 AISpeedMax 80
+update_field gameplay race_bin_career/E135 AISpeedMin 45
+
+update_field gameplay race_bin_career/E154 AIAccelMax 95
+update_field gameplay race_bin_career/E154 AIAccelMin 65
+update_field gameplay race_bin_career/E154 AIHandlingMax 100
+update_field gameplay race_bin_career/E154 AIHandlingMin 70
+update_field gameplay race_bin_career/E154 AISkillMax 90
+update_field gameplay race_bin_career/E154 AISkillMin 55
+update_field gameplay race_bin_career/E154 AISpeedMax 95
+update_field gameplay race_bin_career/E154 AISpeedMin 65
+
+update_field gameplay race_bin_career/E155 AIAccelMax 100
+update_field gameplay race_bin_career/E155 AIAccelMin 70
+update_field gameplay race_bin_career/E155 AIHandlingMax 100
+update_field gameplay race_bin_career/E155 AIHandlingMin 70
+update_field gameplay race_bin_career/E155 AISkillMax 95
+update_field gameplay race_bin_career/E155 AISkillMin 60
+update_field gameplay race_bin_career/E155 AISpeedMax 100
+update_field gameplay race_bin_career/E155 AISpeedMin 70
+
+update_field gameplay race_bin_career/E261 AIAccelMax 95
+update_field gameplay race_bin_career/E261 AIAccelMin 75
+update_field gameplay race_bin_career/E261 AIHandlingMax 100
+update_field gameplay race_bin_career/E261 AIHandlingMin 75
+update_field gameplay race_bin_career/E261 AISkillMax 100
+update_field gameplay race_bin_career/E261 AISkillMin 70
+update_field gameplay race_bin_career/E261 AISpeedMax 95
+update_field gameplay race_bin_career/E261 AISpeedMin 75
+
+update_field gameplay race_bin_career/E262 AIAccelMax 95
+update_field gameplay race_bin_career/E262 AIAccelMin 80
+update_field gameplay race_bin_career/E262 AIHandlingMax 100
+update_field gameplay race_bin_career/E262 AIHandlingMin 80
+update_field gameplay race_bin_career/E262 AISkillMax 100
+update_field gameplay race_bin_career/E262 AISkillMin 75
+update_field gameplay race_bin_career/E262 AISpeedMax 95
+update_field gameplay race_bin_career/E262 AISpeedMin 80
+
+update_field gameplay race_bin_career/E379 AIAccelMax 100
+update_field gameplay race_bin_career/E379 AIAccelMin 80
+update_field gameplay race_bin_career/E379 AIHandlingMax 100
+update_field gameplay race_bin_career/E379 AIHandlingMin 80
+update_field gameplay race_bin_career/E379 AISkillMax 100
+update_field gameplay race_bin_career/E379 AISkillMin 65
+update_field gameplay race_bin_career/E379 AISpeedMax 100
+update_field gameplay race_bin_career/E379 AISpeedMin 80
+
+update_field gameplay race_bin_career/E380 AIAccelMax 100
+update_field gameplay race_bin_career/E380 AIAccelMin 85
+update_field gameplay race_bin_career/E380 AIHandlingMax 100
+update_field gameplay race_bin_career/E380 AIHandlingMin 75
+update_field gameplay race_bin_career/E380 AISkillMax 100
+update_field gameplay race_bin_career/E380 AISkillMin 65
+update_field gameplay race_bin_career/E380 AISpeedMax 100
+update_field gameplay race_bin_career/E380 AISpeedMin 85
+
+-------------------Race Settings: Sprint----------------------
+
+update_field gameplay race_bin_career/E008 AIAccelMax 25
+update_field gameplay race_bin_career/E008 AIAccelMin 20
+update_field gameplay race_bin_career/E008 AIHandlingMax 45
+update_field gameplay race_bin_career/E008 AIHandlingMin 35
+update_field gameplay race_bin_career/E008 AISkillMax 50
+update_field gameplay race_bin_career/E008 AISkillMin 45
+update_field gameplay race_bin_career/E008 AISpeedMax 25
+update_field gameplay race_bin_career/E008 AISpeedMin 20
+
+update_field gameplay race_bin_career/E009 AIAccelMax 25
+update_field gameplay race_bin_career/E009 AIAccelMin 20
+update_field gameplay race_bin_career/E009 AIHandlingMax 40
+update_field gameplay race_bin_career/E009 AIHandlingMin 35
+update_field gameplay race_bin_career/E009 AISkillMax 50
+update_field gameplay race_bin_career/E009 AISkillMin 45
+update_field gameplay race_bin_career/E009 AISpeedMax 25
+update_field gameplay race_bin_career/E009 AISpeedMin 20
+
+update_field gameplay race_bin_career/E013 AIAccelMax 50
+update_field gameplay race_bin_career/E013 AIAccelMin 25
+update_field gameplay race_bin_career/E013 AIHandlingMax 50
+update_field gameplay race_bin_career/E013 AIHandlingMin 35
+update_field gameplay race_bin_career/E013 AISkillMax 80
+update_field gameplay race_bin_career/E013 AISkillMin 50
+update_field gameplay race_bin_career/E013 AISpeedMax 50
+update_field gameplay race_bin_career/E013 AISpeedMin 25
+
+update_field gameplay race_bin_career/E017 AIAccelMax 40
+update_field gameplay race_bin_career/E017 AIAccelMin 25
+update_field gameplay race_bin_career/E017 AIHandlingMax 40
+update_field gameplay race_bin_career/E017 AIHandlingMin 25
+update_field gameplay race_bin_career/E017 AISkillMax 70
+update_field gameplay race_bin_career/E017 AISkillMin 40
+update_field gameplay race_bin_career/E017 AISpeedBias 0
+update_field gameplay race_bin_career/E017 AISpeedMax 40
+update_field gameplay race_bin_career/E017 AISpeedMin 25
+
+update_field gameplay race_bin_career/E018 AIAccelMax 40
+update_field gameplay race_bin_career/E018 AIAccelMin 25
+update_field gameplay race_bin_career/E018 AIHandlingMax 40
+update_field gameplay race_bin_career/E018 AIHandlingMin 25
+update_field gameplay race_bin_career/E018 AISkillMax 70
+update_field gameplay race_bin_career/E018 AISkillMin 40
+update_field gameplay race_bin_career/E018 AISpeedMax 40
+update_field gameplay race_bin_career/E018 AISpeedMin 25
+
+update_field gameplay race_bin_career/E025 AIAccelMax 50
+update_field gameplay race_bin_career/E025 AIAccelMin 25
+update_field gameplay race_bin_career/E025 AIHandlingMax 50
+update_field gameplay race_bin_career/E025 AIHandlingMin 35
+update_field gameplay race_bin_career/E025 AISkillMax 75
+update_field gameplay race_bin_career/E025 AISkillMin 45
+update_field gameplay race_bin_career/E025 AISpeedMax 50
+update_field gameplay race_bin_career/E025 AISpeedMin 25
+
+update_field gameplay race_bin_career/E026 AIAccelMax 50
+update_field gameplay race_bin_career/E026 AIAccelMin 25
+update_field gameplay race_bin_career/E026 AIHandlingMax 50
+update_field gameplay race_bin_career/E026 AIHandlingMin 35
+update_field gameplay race_bin_career/E026 AISkillMax 75
+update_field gameplay race_bin_career/E026 AISkillMin 45
+update_field gameplay race_bin_career/E026 AISpeedMax 50
+update_field gameplay race_bin_career/E026 AISpeedMin 25
+
+update_field gameplay race_bin_career/E027 AIAccelMax 55
+update_field gameplay race_bin_career/E027 AIAccelMin 30
+update_field gameplay race_bin_career/E027 AIHandlingMax 55
+update_field gameplay race_bin_career/E027 AIHandlingMin 35
+update_field gameplay race_bin_career/E027 AISkillMax 80
+update_field gameplay race_bin_career/E027 AISkillMin 50
+update_field gameplay race_bin_career/E027 AISpeedMax 55
+update_field gameplay race_bin_career/E027 AISpeedMin 30
+
+update_field gameplay race_bin_career/E044 AIAccelMax 60
+update_field gameplay race_bin_career/E044 AIAccelMin 30
+update_field gameplay race_bin_career/E044 AIHandlingMax 60
+update_field gameplay race_bin_career/E044 AIHandlingMin 30
+update_field gameplay race_bin_career/E044 AISkillMax 75
+update_field gameplay race_bin_career/E044 AISkillMin 40
+update_field gameplay race_bin_career/E044 AISpeedMax 60
+update_field gameplay race_bin_career/E044 AISpeedMin 30
+
+update_field gameplay race_bin_career/E045 AIAccelMax 65
+update_field gameplay race_bin_career/E045 AIAccelMin 40
+update_field gameplay race_bin_career/E045 AIHandlingMax 65
+update_field gameplay race_bin_career/E045 AIHandlingMin 40
+update_field gameplay race_bin_career/E045 AISkillMax 80
+update_field gameplay race_bin_career/E045 AISkillMin 50
+update_field gameplay race_bin_career/E045 AISpeedMax 65
+update_field gameplay race_bin_career/E045 AISpeedMin 40
+
+update_field gameplay race_bin_career/E052 AIAccelMax 65
+update_field gameplay race_bin_career/E052 AIAccelMin 40
+update_field gameplay race_bin_career/E052 AIHandlingMax 65
+update_field gameplay race_bin_career/E052 AIHandlingMin 40
+update_field gameplay race_bin_career/E052 AISkillMax 85
+update_field gameplay race_bin_career/E052 AISkillMin 55
+update_field gameplay race_bin_career/E052 AISpeedMax 65
+update_field gameplay race_bin_career/E052 AISpeedMin 40
+
+update_field gameplay race_bin_career/E089 AIAccelMax 65
+update_field gameplay race_bin_career/E089 AIAccelMin 40
+update_field gameplay race_bin_career/E089 AIHandlingMax 65
+update_field gameplay race_bin_career/E089 AIHandlingMin 40
+update_field gameplay race_bin_career/E089 AISkillMax 85
+update_field gameplay race_bin_career/E089 AISkillMin 55
+update_field gameplay race_bin_career/E089 AISpeedMax 65
+update_field gameplay race_bin_career/E089 AISpeedMin 40
+
+update_field gameplay race_bin_career/E094 AIAccelMax 65
+update_field gameplay race_bin_career/E094 AIAccelMin 40
+update_field gameplay race_bin_career/E094 AIHandlingMax 65
+update_field gameplay race_bin_career/E094 AIHandlingMin 40
+update_field gameplay race_bin_career/E094 AISkillMax 85
+update_field gameplay race_bin_career/E094 AISkillMin 55
+update_field gameplay race_bin_career/E094 AISpeedMax 65
+update_field gameplay race_bin_career/E094 AISpeedMin 40
+
+update_field gameplay race_bin_career/E104 AIAccelMax 70
+update_field gameplay race_bin_career/E104 AIAccelMin 40
+update_field gameplay race_bin_career/E104 AIHandlingMax 70
+update_field gameplay race_bin_career/E104 AIHandlingMin 45
+update_field gameplay race_bin_career/E104 AISkillMax 85
+update_field gameplay race_bin_career/E104 AISkillMin 55
+update_field gameplay race_bin_career/E104 AISpeedMax 70
+update_field gameplay race_bin_career/E104 AISpeedMin 40
+
+update_field gameplay race_bin_career/E136 AIAccelMax 75
+update_field gameplay race_bin_career/E136 AIAccelMin 40
+update_field gameplay race_bin_career/E136 AIHandlingMax 80
+update_field gameplay race_bin_career/E136 AIHandlingMin 45
+update_field gameplay race_bin_career/E136 AISkillMax 85
+update_field gameplay race_bin_career/E136 AISkillMin 55
+update_field gameplay race_bin_career/E136 AISpeedBias 60
+update_field gameplay race_bin_career/E136 AISpeedMax 75
+update_field gameplay race_bin_career/E136 AISpeedMin 40
+
+update_field gameplay race_bin_career/E152 AIAccelMax 80
+update_field gameplay race_bin_career/E152 AIAccelMin 45
+update_field gameplay race_bin_career/E152 AIHandlingMax 85
+update_field gameplay race_bin_career/E152 AIHandlingMin 50
+update_field gameplay race_bin_career/E152 AISkillMax 85
+update_field gameplay race_bin_career/E152 AISkillMin 55
+update_field gameplay race_bin_career/E152 AISpeedMax 80
+update_field gameplay race_bin_career/E152 AISpeedMin 45
+
+update_field gameplay race_bin_career/E153 AIAccelMax 80
+update_field gameplay race_bin_career/E153 AIAccelMin 45
+update_field gameplay race_bin_career/E153 AIHandlingMax 85
+update_field gameplay race_bin_career/E153 AIHandlingMin 50
+update_field gameplay race_bin_career/E153 AISkillMax 85
+update_field gameplay race_bin_career/E153 AISkillMin 55
+update_field gameplay race_bin_career/E153 AISpeedMax 80
+update_field gameplay race_bin_career/E153 AISpeedMin 45
+
+update_field gameplay race_bin_career/E172 AIAccelMax 90
+update_field gameplay race_bin_career/E172 AIAccelMin 50
+update_field gameplay race_bin_career/E172 AIHandlingMax 95
+update_field gameplay race_bin_career/E172 AIHandlingMin 55
+update_field gameplay race_bin_career/E172 AISkillMax 85
+update_field gameplay race_bin_career/E172 AISkillMin 55
+update_field gameplay race_bin_career/E172 AISpeedMax 90
+update_field gameplay race_bin_career/E172 AISpeedMin 50
+
+update_field gameplay race_bin_career/E173 AIAccelMax 95
+update_field gameplay race_bin_career/E173 AIAccelMin 55
+update_field gameplay race_bin_career/E173 AIHandlingMax 95
+update_field gameplay race_bin_career/E173 AIHandlingMin 55
+update_field gameplay race_bin_career/E173 AISkillMax 85
+update_field gameplay race_bin_career/E173 AISkillMin 55
+update_field gameplay race_bin_career/E173 AISpeedMax 95
+update_field gameplay race_bin_career/E173 AISpeedMin 55
+
+update_field gameplay race_bin_career/E179 AIAccelMax 90
+update_field gameplay race_bin_career/E179 AIAccelMin 50
+update_field gameplay race_bin_career/E179 AIHandlingMax 95
+update_field gameplay race_bin_career/E179 AIHandlingMin 55
+update_field gameplay race_bin_career/E179 AISkillMax 95
+update_field gameplay race_bin_career/E179 AISkillMin 55
+update_field gameplay race_bin_career/E179 AISpeedMax 90
+update_field gameplay race_bin_career/E179 AISpeedMin 50
+
+update_field gameplay race_bin_career/E197 AIAccelMax 90
+update_field gameplay race_bin_career/E197 AIAccelMin 50
+update_field gameplay race_bin_career/E197 AIHandlingMax 95
+update_field gameplay race_bin_career/E197 AIHandlingMin 60
+update_field gameplay race_bin_career/E197 AISkillMax 95
+update_field gameplay race_bin_career/E197 AISkillMin 60
+update_field gameplay race_bin_career/E197 AISpeedMax 90
+update_field gameplay race_bin_career/E197 AISpeedMin 50
+
+update_field gameplay race_bin_career/E198 AIAccelMax 90
+update_field gameplay race_bin_career/E198 AIAccelMin 50
+update_field gameplay race_bin_career/E198 AIHandlingMax 95
+update_field gameplay race_bin_career/E198 AIHandlingMin 60
+update_field gameplay race_bin_career/E198 AISkillMax 95
+update_field gameplay race_bin_career/E198 AISkillMin 60
+update_field gameplay race_bin_career/E198 AISpeedMax 90
+update_field gameplay race_bin_career/E198 AISpeedMin 50
+
+update_field gameplay race_bin_career/E199 AIAccelMax 90
+update_field gameplay race_bin_career/E199 AIAccelMin 50
+update_field gameplay race_bin_career/E199 AIHandlingMax 95
+update_field gameplay race_bin_career/E199 AIHandlingMin 60
+update_field gameplay race_bin_career/E199 AISkillMax 95
+update_field gameplay race_bin_career/E199 AISkillMin 60
+update_field gameplay race_bin_career/E199 AISpeedMax 90
+update_field gameplay race_bin_career/E199 AISpeedMin 50
+
+update_field gameplay race_bin_career/E200 AIAccelMax 90
+update_field gameplay race_bin_career/E200 AIAccelMin 50
+update_field gameplay race_bin_career/E200 AIHandlingMax 95
+update_field gameplay race_bin_career/E200 AIHandlingMin 60
+update_field gameplay race_bin_career/E200 AISkillMax 95
+update_field gameplay race_bin_career/E200 AISkillMin 60
+update_field gameplay race_bin_career/E200 AISpeedMax 90
+update_field gameplay race_bin_career/E200 AISpeedMin 50
+
+update_field gameplay race_bin_career/E203 AIAccelMax 90
+update_field gameplay race_bin_career/E203 AIAccelMin 50
+update_field gameplay race_bin_career/E203 AIHandlingMax 95
+update_field gameplay race_bin_career/E203 AIHandlingMin 60
+update_field gameplay race_bin_career/E203 AISkillMax 95
+update_field gameplay race_bin_career/E203 AISkillMin 60
+update_field gameplay race_bin_career/E203 AISpeedMax 90
+update_field gameplay race_bin_career/E203 AISpeedMin 50
+
+update_field gameplay race_bin_career/E204 AIAccelMax 90
+update_field gameplay race_bin_career/E204 AIAccelMin 55
+update_field gameplay race_bin_career/E204 AIHandlingMax 95
+update_field gameplay race_bin_career/E204 AIHandlingMin 65
+update_field gameplay race_bin_career/E204 AISkillMax 95
+update_field gameplay race_bin_career/E204 AISkillMin 65
+update_field gameplay race_bin_career/E204 AISpeedMax 90
+update_field gameplay race_bin_career/E204 AISpeedMin 55
+
+update_field gameplay race_bin_career/E236 AIAccelMax 95
+update_field gameplay race_bin_career/E236 AIAccelMin 65
+update_field gameplay race_bin_career/E236 AIHandlingMax 95
+update_field gameplay race_bin_career/E236 AIHandlingMin 65
+update_field gameplay race_bin_career/E236 AISkillMax 90
+update_field gameplay race_bin_career/E236 AISkillMin 60
+update_field gameplay race_bin_career/E236 AISpeedMax 95
+update_field gameplay race_bin_career/E236 AISpeedMin 65
+
+update_field gameplay race_bin_career/E237 AIAccelMax 95
+update_field gameplay race_bin_career/E237 AIAccelMin 65
+update_field gameplay race_bin_career/E237 AIHandlingMax 95
+update_field gameplay race_bin_career/E237 AIHandlingMin 65
+update_field gameplay race_bin_career/E237 AISkillMax 90
+update_field gameplay race_bin_career/E237 AISkillMin 60
+update_field gameplay race_bin_career/E237 AISpeedMax 95
+update_field gameplay race_bin_career/E237 AISpeedMin 65
+
+update_field gameplay race_bin_career/E260 AIAccelMax 95
+update_field gameplay race_bin_career/E260 AIAccelMin 65
+update_field gameplay race_bin_career/E260 AIHandlingMax 95
+update_field gameplay race_bin_career/E260 AIHandlingMin 65
+update_field gameplay race_bin_career/E260 AISkillMax 90
+update_field gameplay race_bin_career/E260 AISkillMin 60
+update_field gameplay race_bin_career/E260 AISpeedMax 95
+update_field gameplay race_bin_career/E260 AISpeedMin 65
+
+update_field gameplay race_bin_career/E269 AIAccelMax 90
+update_field gameplay race_bin_career/E269 AIAccelMin 65
+update_field gameplay race_bin_career/E269 AIHandlingMax 95
+update_field gameplay race_bin_career/E269 AIHandlingMin 465
+update_field gameplay race_bin_career/E269 AISkillMax 90
+update_field gameplay race_bin_career/E269 AISkillMin 60
+update_field gameplay race_bin_career/E269 AISpeedMax 95
+update_field gameplay race_bin_career/E269 AISpeedMin 65
+
+update_field gameplay race_bin_career/E270 AIAccelMax 95
+update_field gameplay race_bin_career/E270 AIAccelMin 70
+update_field gameplay race_bin_career/E270 AIHandlingMax 95
+update_field gameplay race_bin_career/E270 AIHandlingMin 70
+update_field gameplay race_bin_career/E270 AISkillMax 90
+update_field gameplay race_bin_career/E270 AISkillMin 60
+update_field gameplay race_bin_career/E270 AISpeedMax 95
+update_field gameplay race_bin_career/E270 AISpeedMin 70
+
+update_field gameplay race_bin_career/E300 AIAccelMax 100
+update_field gameplay race_bin_career/E300 AIAccelMin 75
+update_field gameplay race_bin_career/E300 AIHandlingMax 100
+update_field gameplay race_bin_career/E300 AIHandlingMin 75
+update_field gameplay race_bin_career/E300 AISkillMax 90
+update_field gameplay race_bin_career/E300 AISkillMin 60
+update_field gameplay race_bin_career/E300 AISpeedMax 100
+update_field gameplay race_bin_career/E300 AISpeedMin 75
+
+update_field gameplay race_bin_career/E371 AIAccelMax 65
+update_field gameplay race_bin_career/E371 AIAccelMin 45
+update_field gameplay race_bin_career/E371 AIHandlingMax 65
+update_field gameplay race_bin_career/E371 AIHandlingMin 45
+update_field gameplay race_bin_career/E371 AISkillMax 80
+update_field gameplay race_bin_career/E371 AISkillMin 50
+update_field gameplay race_bin_career/E371 AISpeedMax 65
+update_field gameplay race_bin_career/E371 AISpeedMin 45
+
+update_field gameplay race_bin_career/E372 AIAccelMax 60
+update_field gameplay race_bin_career/E372 AIAccelMin 35
+update_field gameplay race_bin_career/E372 AIHandlingMax 60
+update_field gameplay race_bin_career/E372 AIHandlingMin 35
+update_field gameplay race_bin_career/E372 AISkillMax 70
+update_field gameplay race_bin_career/E372 AISkillMin 50
+update_field gameplay race_bin_career/E372 AISpeedMax 60
+update_field gameplay race_bin_career/E372 AISpeedMin 35
+
+update_field gameplay race_bin_career/E374 AIAccelMax 90
+update_field gameplay race_bin_career/E374 AIAccelMin 75
+update_field gameplay race_bin_career/E374 AIHandlingMax 90
+update_field gameplay race_bin_career/E374 AIHandlingMin 75
+update_field gameplay race_bin_career/E374 AISkillMax 90
+update_field gameplay race_bin_career/E374 AISkillMin 60
+update_field gameplay race_bin_career/E374 AISpeedMax 90
+update_field gameplay race_bin_career/E374 AISpeedMin 75
+
+update_field gameplay race_bin_career/E375 AIAccelMax 75
+update_field gameplay race_bin_career/E375 AIAccelMin 55
+update_field gameplay race_bin_career/E375 AIHandlingMax 75
+update_field gameplay race_bin_career/E375 AIHandlingMin 55
+update_field gameplay race_bin_career/E375 AISkillMax 85
+update_field gameplay race_bin_career/E375 AISkillMin 50
+update_field gameplay race_bin_career/E375 AISpeedMax 75
+update_field gameplay race_bin_career/E375 AISpeedMin 55
+
+update_field gameplay race_bin_career/E376 AIAccelMax 90
+update_field gameplay race_bin_career/E376 AIAccelMin 75
+update_field gameplay race_bin_career/E376 AIHandlingMax 90
+update_field gameplay race_bin_career/E376 AIHandlingMin 75
+update_field gameplay race_bin_career/E376 AISkillMax 90
+update_field gameplay race_bin_career/E376 AISkillMin 60
+update_field gameplay race_bin_career/E376 AISpeedMax 90
+update_field gameplay race_bin_career/E376 AISpeedMin 75
+
+update_field gameplay race_bin_career/E377 AIAccelMax 90
+update_field gameplay race_bin_career/E377 AIAccelMin 75
+update_field gameplay race_bin_career/E377 AIHandlingMax 90
+update_field gameplay race_bin_career/E377 AIHandlingMin 75
+update_field gameplay race_bin_career/E377 AISkillMax 90
+update_field gameplay race_bin_career/E377 AISkillMin 60
+update_field gameplay race_bin_career/E377 AISpeedMax 90
+update_field gameplay race_bin_career/E377 AISpeedMin 75
+
+update_field gameplay race_bin_career/E378 AIAccelMax 100
+update_field gameplay race_bin_career/E378 AIAccelMin 70
+update_field gameplay race_bin_career/E378 AIHandlingMax 100
+update_field gameplay race_bin_career/E378 AIHandlingMin 70
+update_field gameplay race_bin_career/E378 AISkillMax 90
+update_field gameplay race_bin_career/E378 AISkillMin 60
+update_field gameplay race_bin_career/E378 AISpeedMax 100
+update_field gameplay race_bin_career/E378 AISpeedMin 70
+
+update_field gameplay race_bin_career/E381 AIAccelMax 100
+update_field gameplay race_bin_career/E381 AIAccelMin 70
+update_field gameplay race_bin_career/E381 AIHandlingMax 100
+update_field gameplay race_bin_career/E381 AIHandlingMin 70
+update_field gameplay race_bin_career/E381 AISkillMax 90
+update_field gameplay race_bin_career/E381 AISkillMin 60
+update_field gameplay race_bin_career/E381 AISpeedMax 100
+update_field gameplay race_bin_career/E381 AISpeedMin 70
+
+update_field gameplay race_bin_career/E509 AISkillMax 90
+update_field gameplay race_bin_career/E509 AISkillMin 60
+
+update_field gameplay race_bin_career/E510 AISkillMax 90
+update_field gameplay race_bin_career/E510 AISkillMin 60
+
+update_field gameplay race_bin_career/E511 AISkillMax 90
+update_field gameplay race_bin_career/E511 AISkillMin 60
+
+update_field gameplay race_bin_career/E516 AIAccelMax 85
+update_field gameplay race_bin_career/E516 AIAccelMin 60
+update_field gameplay race_bin_career/E516 AIHandlingMax 85
+update_field gameplay race_bin_career/E516 AIHandlingMin 60
+update_field gameplay race_bin_career/E516 AISkillMax 85
+update_field gameplay race_bin_career/E516 AISkillMin 70
+update_field gameplay race_bin_career/E516 AISpeedMax 85
+update_field gameplay race_bin_career/E516 AISpeedMin 60
+
+-------------------Race Settings: Circuit----------------------
+
+update_field gameplay race_bin_career/E007 AIAccelMax 25
+update_field gameplay race_bin_career/E007 AIAccelMin 20
+update_field gameplay race_bin_career/E007 AIHandlingMax 40
+update_field gameplay race_bin_career/E007 AIHandlingMin 35
+update_field gameplay race_bin_career/E007 AISkillMax 50
+update_field gameplay race_bin_career/E007 AISkillMin 40
+update_field gameplay race_bin_career/E007 AISpeedMax 25
+update_field gameplay race_bin_career/E007 AISpeedMin 20
+
+update_field gameplay race_bin_career/E016 AIAccelMax 40
+update_field gameplay race_bin_career/E016 AIAccelMin 25
+update_field gameplay race_bin_career/E016 AIHandlingMax 40
+update_field gameplay race_bin_career/E016 AIHandlingMin 25
+update_field gameplay race_bin_career/E016 AISkillMax 70
+update_field gameplay race_bin_career/E016 AISkillMin 40
+update_field gameplay race_bin_career/E016 AISpeedMax 40
+update_field gameplay race_bin_career/E016 AISpeedMin 25
+
+update_field gameplay race_bin_career/E024 AIAccelMax 45
+update_field gameplay race_bin_career/E024 AIAccelMin 30
+update_field gameplay race_bin_career/E024 AIHandlingMax 50
+update_field gameplay race_bin_career/E024 AIHandlingMin 35
+update_field gameplay race_bin_career/E024 AISkillMax 75
+update_field gameplay race_bin_career/E024 AISkillMin 45
+update_field gameplay race_bin_career/E024 AISpeedMax 45
+update_field gameplay race_bin_career/E024 AISpeedMin 30
+
+update_field gameplay race_bin_career/E043 AIAccelMax 65
+update_field gameplay race_bin_career/E043 AIAccelMin 40
+update_field gameplay race_bin_career/E043 AIHandlingMax 65
+update_field gameplay race_bin_career/E043 AIHandlingMin 40
+update_field gameplay race_bin_career/E043 AISkillMax 80
+update_field gameplay race_bin_career/E043 AISkillMin 50
+update_field gameplay race_bin_career/E043 AISpeedMax 65
+update_field gameplay race_bin_career/E043 AISpeedMin 40
+
+update_field gameplay race_bin_career/E062 AIAccelMax 60
+update_field gameplay race_bin_career/E062 AIAccelMin 30
+update_field gameplay race_bin_career/E062 AIHandlingMax 60
+update_field gameplay race_bin_career/E062 AIHandlingMin 30
+update_field gameplay race_bin_career/E062 AISkillMax 75
+update_field gameplay race_bin_career/E062 AISkillMin 40
+update_field gameplay race_bin_career/E062 AISpeedMax 60
+update_field gameplay race_bin_career/E062 AISpeedMin 30
+
+update_field gameplay race_bin_career/E063 AIAccelMax 60
+update_field gameplay race_bin_career/E063 AIAccelMin 30
+update_field gameplay race_bin_career/E063 AIHandlingMax 60
+update_field gameplay race_bin_career/E063 AIHandlingMin 30
+update_field gameplay race_bin_career/E063 AISkillMax 75
+update_field gameplay race_bin_career/E063 AISkillMin 40
+update_field gameplay race_bin_career/E063 AISpeedMax 60
+update_field gameplay race_bin_career/E063 AISpeedMin 40
+
+update_field gameplay race_bin_career/E088 AIAccelMax 60
+update_field gameplay race_bin_career/E088 AIAccelMin 30
+update_field gameplay race_bin_career/E088 AIHandlingMax 60
+update_field gameplay race_bin_career/E088 AIHandlingMin 30
+update_field gameplay race_bin_career/E088 AISkillMax 75
+update_field gameplay race_bin_career/E088 AISkillMin 40
+update_field gameplay race_bin_career/E088 AISpeedMax 60
+update_field gameplay race_bin_career/E088 AISpeedMin 30
+
+update_field gameplay race_bin_career/E111 AIAccelMax 65
+update_field gameplay race_bin_career/E111 AIAccelMin 40
+update_field gameplay race_bin_career/E111 AIHandlingMax 65
+update_field gameplay race_bin_career/E111 AIHandlingMin 45
+update_field gameplay race_bin_career/E111 AISkillMax 85
+update_field gameplay race_bin_career/E111 AISkillMin 70
+update_field gameplay race_bin_career/E111 AISpeedMax 65
+update_field gameplay race_bin_career/E111 AISpeedMin 40
+
+update_field gameplay race_bin_career/E112 AIAccelMax 65
+update_field gameplay race_bin_career/E112 AIAccelMin 30
+update_field gameplay race_bin_career/E112 AIHandlingMax 70
+update_field gameplay race_bin_career/E112 AIHandlingMin 35
+update_field gameplay race_bin_career/E112 AISkillMax 80
+update_field gameplay race_bin_career/E112 AISkillMin 40
+update_field gameplay race_bin_career/E112 AISpeedMax 65
+update_field gameplay race_bin_career/E112 AISpeedMin 30
+
+update_field gameplay race_bin_career/E124 AISkillMax 80
+update_field gameplay race_bin_career/E124 AISkillMin 55
+
+update_field gameplay race_bin_career/E129 AIAccelMax 75
+update_field gameplay race_bin_career/E129 AIAccelMin 40
+update_field gameplay race_bin_career/E129 AIHandlingMax 80
+update_field gameplay race_bin_career/E129 AIHandlingMin 45
+update_field gameplay race_bin_career/E129 AISkillMax 80
+update_field gameplay race_bin_career/E129 AISkillMin 40
+update_field gameplay race_bin_career/E129 AISpeedMax 75
+update_field gameplay race_bin_career/E129 AISpeedMin 40
+
+update_field gameplay race_bin_career/E150 AIAccelMax 75
+update_field gameplay race_bin_career/E150 AIAccelMin 40
+update_field gameplay race_bin_career/E150 AIHandlingMax 80
+update_field gameplay race_bin_career/E150 AIHandlingMin 45
+update_field gameplay race_bin_career/E150 AISkillMax 80
+update_field gameplay race_bin_career/E150 AISkillMin 45
+update_field gameplay race_bin_career/E150 AISpeedMax 75
+update_field gameplay race_bin_career/E150 AISpeedMin 40
+
+update_field gameplay race_bin_career/E151 AIAccelMax 75
+update_field gameplay race_bin_career/E151 AIAccelMin 40
+update_field gameplay race_bin_career/E151 AIHandlingMax 80
+update_field gameplay race_bin_career/E151 AIHandlingMin 45
+update_field gameplay race_bin_career/E151 AISkillMax 80
+update_field gameplay race_bin_career/E151 AISkillMin 45
+update_field gameplay race_bin_career/E151 AISpeedMax 75
+update_field gameplay race_bin_career/E151 AISpeedMin 40
+
+update_field gameplay race_bin_career/E170 AIAccelMax 90
+update_field gameplay race_bin_career/E170 AIAccelMin 50
+update_field gameplay race_bin_career/E170 AIHandlingMax 95
+update_field gameplay race_bin_career/E170 AIHandlingMin 55
+update_field gameplay race_bin_career/E170 AISkillMax 90
+update_field gameplay race_bin_career/E170 AISkillMin 50
+update_field gameplay race_bin_career/E170 AISpeedMax 90
+update_field gameplay race_bin_career/E170 AISpeedMin 50
+
+update_field gameplay race_bin_career/E171 AIAccelMax 90
+update_field gameplay race_bin_career/E171 AIAccelMin 50
+update_field gameplay race_bin_career/E171 AIHandlingMax 95
+update_field gameplay race_bin_career/E171 AIHandlingMin 55
+update_field gameplay race_bin_career/E171 AISkillMax 90
+update_field gameplay race_bin_career/E171 AISkillMin 50
+update_field gameplay race_bin_career/E171 AISpeedMax 90
+update_field gameplay race_bin_career/E171 AISpeedMin 50
+
+update_field gameplay race_bin_career/E205 AIAccelMax 95
+update_field gameplay race_bin_career/E205 AIAccelMin 65
+update_field gameplay race_bin_career/E205 AIHandlingMax 95
+update_field gameplay race_bin_career/E205 AIHandlingMin 65
+update_field gameplay race_bin_career/E205 AISkillMax 90
+update_field gameplay race_bin_career/E205 AISkillMin 60
+update_field gameplay race_bin_career/E205 AISpeedMax 95
+update_field gameplay race_bin_career/E205 AISpeedMin 65
+
+update_field gameplay race_bin_career/E233 AIAccelMax 90
+update_field gameplay race_bin_career/E233 AIAccelMin 65
+update_field gameplay race_bin_career/E233 AIHandlingMax 90
+update_field gameplay race_bin_career/E233 AIHandlingMin 65
+update_field gameplay race_bin_career/E233 AISkillMax 90
+update_field gameplay race_bin_career/E233 AISkillMin 60
+update_field gameplay race_bin_career/E233 AISpeedMax 95
+update_field gameplay race_bin_career/E233 AISpeedMin 65
+
+update_field gameplay race_bin_career/E259 AIAccelMax 95
+update_field gameplay race_bin_career/E259 AIAccelMin 65
+update_field gameplay race_bin_career/E259 AIHandlingMax 95
+update_field gameplay race_bin_career/E259 AIHandlingMin 65
+update_field gameplay race_bin_career/E259 AISkillMax 90
+update_field gameplay race_bin_career/E259 AISkillMin 60
+update_field gameplay race_bin_career/E259 AISpeedMax 95
+update_field gameplay race_bin_career/E259 AISpeedMin 65
+
+update_field gameplay race_bin_career/E268 AIAccelMax 90
+update_field gameplay race_bin_career/E268 AIAccelMin 60
+update_field gameplay race_bin_career/E268 AIHandlingMax 95
+update_field gameplay race_bin_career/E268 AIHandlingMin 65
+update_field gameplay race_bin_career/E268 AISkillMax 90
+update_field gameplay race_bin_career/E268 AISkillMin 60
+update_field gameplay race_bin_career/E268 AISpeedMax 95
+update_field gameplay race_bin_career/E268 AISpeedMin 65
+
+update_field gameplay race_bin_career/E298 AIAccelMax 90
+update_field gameplay race_bin_career/E298 AIAccelMin 60
+update_field gameplay race_bin_career/E298 AIHandlingMax 95
+update_field gameplay race_bin_career/E298 AIHandlingMin 65
+update_field gameplay race_bin_career/E298 AISkillMax 90
+update_field gameplay race_bin_career/E298 AISkillMin 60
+update_field gameplay race_bin_career/E298 AISpeedMax 90
+update_field gameplay race_bin_career/E298 AISpeedMin 60
+
+update_field gameplay race_bin_career/E373 AIAccelMax 95
+update_field gameplay race_bin_career/E373 AIAccelMin 65
+update_field gameplay race_bin_career/E373 AIHandlingMax 95
+update_field gameplay race_bin_career/E373 AIHandlingMin 65
+update_field gameplay race_bin_career/E373 AISkillMax 90
+update_field gameplay race_bin_career/E373 AISkillMin 60
+update_field gameplay race_bin_career/E373 AISpeedMax 95
+update_field gameplay race_bin_career/E373 AISpeedMin 65
+
+update_field gameplay race_bin_career/E500 AISkillMax 90
+update_field gameplay race_bin_career/E500 AISkillMin 60
+
+update_field gameplay race_bin_career/E501 AISkillMax 90
+update_field gameplay race_bin_career/E501 AISkillMin 60
+
+update_field gameplay race_bin_career/E502 AISkillMax 90
+update_field gameplay race_bin_career/E502 AISkillMin 60
+
+update_field gameplay race_bin_career/E503 AISkillMax 90
+update_field gameplay race_bin_career/E503 AISkillMin 60
+
+-------------------Race Settings: HB----------------------
+
+update_field gameplay race_bin_career/E010 AIAccelMax 25
+update_field gameplay race_bin_career/E010 AIAccelMin 20
+update_field gameplay race_bin_career/E010 AIHandlingMax 40
+update_field gameplay race_bin_career/E010 AIHandlingMin 35
+update_field gameplay race_bin_career/E010 AISkillMax 50
+update_field gameplay race_bin_career/E010 AISkillMin 45
+update_field gameplay race_bin_career/E010 AISpeedMax 25
+update_field gameplay race_bin_career/E010 AISpeedMin 20
+
+update_field gameplay race_bin_career/E019 AIAccelMax 40
+update_field gameplay race_bin_career/E019 AIAccelMin 25
+update_field gameplay race_bin_career/E019 AIHandlingMax 40
+update_field gameplay race_bin_career/E019 AIHandlingMin 24
+update_field gameplay race_bin_career/E019 AISkillMax 70
+update_field gameplay race_bin_career/E019 AISkillMin 40
+update_field gameplay race_bin_career/E019 AISpeedMax 40
+update_field gameplay race_bin_career/E019 AISpeedMin 25
+
+update_field gameplay race_bin_career/E037 AIAccelMax 65
+update_field gameplay race_bin_career/E037 AIAccelMin 40
+update_field gameplay race_bin_career/E037 AIHandlingMax 65
+update_field gameplay race_bin_career/E037 AIHandlingMin 40
+update_field gameplay race_bin_career/E037 AISkillMax 80
+update_field gameplay race_bin_career/E037 AISkillMin 50
+update_field gameplay race_bin_career/E037 AISpeedMax 65
+update_field gameplay race_bin_career/E037 AISpeedMin 40
+
+update_field gameplay race_bin_career/E081 AIAccelMax 60
+update_field gameplay race_bin_career/E081 AIAccelMin 30
+update_field gameplay race_bin_career/E081 AIHandlingMax 60
+update_field gameplay race_bin_career/E081 AIHandlingMin 30
+update_field gameplay race_bin_career/E081 AISkillMax 75
+update_field gameplay race_bin_career/E081 AISkillMin 40
+update_field gameplay race_bin_career/E081 AISpeedBias 30
+update_field gameplay race_bin_career/E081 AISpeedMax 60
+update_field gameplay race_bin_career/E081 AISpeedMin 30
+
+update_field gameplay race_bin_career/E093 AIAccelMax 60
+update_field gameplay race_bin_career/E093 AIAccelMin 30
+update_field gameplay race_bin_career/E093 AIHandlingMax 60
+update_field gameplay race_bin_career/E093 AIHandlingMin 30
+update_field gameplay race_bin_career/E093 AISkillMax 75
+update_field gameplay race_bin_career/E093 AISkillMin 40
+update_field gameplay race_bin_career/E093 AISpeedMax 60
+update_field gameplay race_bin_career/E093 AISpeedMin 30
+
+update_field gameplay race_bin_career/E103 AIAccelMax 65
+update_field gameplay race_bin_career/E103 AIAccelMin 35
+update_field gameplay race_bin_career/E103 AIHandlingMax 65
+update_field gameplay race_bin_career/E103 AIHandlingMin 35
+update_field gameplay race_bin_career/E103 AISkillMax 70
+update_field gameplay race_bin_career/E103 AISpeedMax 65
+update_field gameplay race_bin_career/E103 AISpeedMin 35
+
+update_field gameplay race_bin_career/E133 AIAccelMax 75
+update_field gameplay race_bin_career/E133 AIAccelMin 40
+update_field gameplay race_bin_career/E133 AIHandlingMax 80
+update_field gameplay race_bin_career/E133 AIHandlingMin 45
+update_field gameplay race_bin_career/E133 AISkillMax 55
+update_field gameplay race_bin_career/E133 AISkillMin 45
+update_field gameplay race_bin_career/E133 AISpeedMax 75
+update_field gameplay race_bin_career/E133 AISpeedMin 40
+
+update_field gameplay race_bin_career/E165 AIAccelMax 95
+update_field gameplay race_bin_career/E165 AIAccelMin 65
+update_field gameplay race_bin_career/E165 AIHandlingMax 95
+update_field gameplay race_bin_career/E165 AIHandlingMin 65
+update_field gameplay race_bin_career/E165 AISkillMax 85
+update_field gameplay race_bin_career/E165 AISkillMin 50
+update_field gameplay race_bin_career/E165 AISpeedMax 95
+update_field gameplay race_bin_career/E165 AISpeedMin 65
+
+update_field gameplay race_bin_career/E174 AIAccelMax 90
+update_field gameplay race_bin_career/E174 AIAccelMin 50
+update_field gameplay race_bin_career/E174 AIHandlingMax 90
+update_field gameplay race_bin_career/E174 AIHandlingMin 50
+update_field gameplay race_bin_career/E174 AISkillMax 85
+update_field gameplay race_bin_career/E174 AISkillMin 50
+update_field gameplay race_bin_career/E174 AISpeedMax 90
+update_field gameplay race_bin_career/E174 AISpeedMin 50
+
+update_field gameplay race_bin_career/E255 AIAccelMax 95
+update_field gameplay race_bin_career/E255 AIAccelMin 65
+update_field gameplay race_bin_career/E255 AIHandlingMax 95
+update_field gameplay race_bin_career/E255 AIHandlingMin 65
+update_field gameplay race_bin_career/E255 AISkillMax 85
+update_field gameplay race_bin_career/E255 AISkillMin 60
+update_field gameplay race_bin_career/E255 AISpeedMax 95
+update_field gameplay race_bin_career/E255 AISpeedMin 65
+
+update_field gameplay race_bin_career/E256 AISkillMax 75
+update_field gameplay race_bin_career/E256 AISkillMin 60
+
+update_field gameplay race_bin_career/E257 AIAccelMin 70
+update_field gameplay race_bin_career/E257 AIHandlingMin 70
+update_field gameplay race_bin_career/E257 AISkillMax 90
+update_field gameplay race_bin_career/E257 AISkillMin 60
+update_field gameplay race_bin_career/E257 AISpeedMin 70
+
+update_field gameplay race_bin_career/E258 AIAccelMin 70
+update_field gameplay race_bin_career/E258 AIHandlingMin 70
+update_field gameplay race_bin_career/E258 AISkillMax 90
+update_field gameplay race_bin_career/E258 AISkillMin 60
+update_field gameplay race_bin_career/E258 AISpeedMin 70
+
+update_field gameplay race_bin_career/E303 AIAccelMin 75
+update_field gameplay race_bin_career/E303 AIHandlingMin 75
+update_field gameplay race_bin_career/E303 AISkillMax 95
+update_field gameplay race_bin_career/E303 AISkillMin 60
+update_field gameplay race_bin_career/E303 AISpeedMin 75
+
+update_field gameplay race_bin_career/E410 AIAccelMin 75
+update_field gameplay race_bin_career/E410 AIHandlingMin 75
+update_field gameplay race_bin_career/E410 AISkillMax 95
+update_field gameplay race_bin_career/E410 AISkillMin 60
+update_field gameplay race_bin_career/E410 AISpeedMin 75
+
+update_field gameplay race_bin_career/E515 AIAccelMax 95
+update_field gameplay race_bin_career/E515 AIAccelMin 60
+update_field gameplay race_bin_career/E515 AIHandlingMax 95
+update_field gameplay race_bin_career/E515 AIHandlingMin 60
+update_field gameplay race_bin_career/E515 AISkillMax 85
+update_field gameplay race_bin_career/E515 AISkillMin 60
+update_field gameplay race_bin_career/E515 AISpeedMax 95
+update_field gameplay race_bin_career/E515 AISpeedMin 60
