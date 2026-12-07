@@ -83,3 +83,17 @@ several times passed through its earlier values each time (Redux's UCPO sets 101
 Pursuits 1222); now only the last value of each field is kept (attrib.inc vlt_drop_repeats), the state VltEd itself
 leaves. And when one script is switched off in F10 (all remembered values are put back), the scripts still on are
 applied again in the same pass instead of 2 s or more later.
+
+## Release 1.2.3 (2026-12-07): game threads keep the main thread's priority
+The person's race at 22:49 fell from 120 to about 55 fps for 28 s (the Mac was also recording the screen and playing a
+video). The journal showed the main loop's passes at 12-20 ms with no more draws than before, and the GPU's time per
+frame doubled for the first half; the automatic stack sample showed every guest thread waiting: the main thread for
+the scheduler's baton (guest_yield), the baton threads in sched_wait_locked. The run log said why they wait longer
+under load: the baton threads (Job Manager, sound, network...) ran at the "default" priority class while the main
+thread is "user-interactive". Only one of them runs at a time and the baton passes between them many times a frame,
+so together they are one serial thread on the frame's critical path; at default class macOS wakes them later and
+may put them on efficiency cores when other programs compete. kit/runtime/kernel32.cpp thread_host_main now gives
+every guest thread the main thread's class (RECOMP_GUEST_THREADS_DEFAULT_CLASS=1 = old). Not reproduced here (the
+slowdown needs the person's load); checked that the game starts and the log lists the threads as user-interactive.
+The morning slowdown (07:05, 2500-3100 draws a frame, main thread in the game's own vehicle code) was a genuinely
+heavy scene and is not changed by this.

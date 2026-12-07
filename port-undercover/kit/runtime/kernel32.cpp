@@ -3749,8 +3749,17 @@ void *thread_host_main(void *arg) {
     t_is_guest = true;
     t_ctx = &t->ctx;
     t_id = t->id;
-    // Evidence only (Test58): the class this worker's host thread runs at. Raising it
-    // to the main thread's was measured (A/B) and made no difference; not applied.
+    // The class this worker's host thread runs at (Test58: raising it to the main thread's made no difference on an
+    // idle Mac, so it was left at default). 2026-12-07 (NFS Undercover, a race at 22:49 that fell from 120 to ~55 fps
+    // for 28 s while the Mac was also recording the screen and playing a video): the stack sample showed every guest
+    // thread waiting - the main thread for the baton in guest_yield, the baton threads in sched_wait_locked - and the
+    // main loop's passes at 12-20 ms with no more draws than before. Only one baton thread runs at a time and the
+    // baton passes between them many times a frame, so together they are one serial thread on the frame's critical
+    // path; at default class macOS may wake them late and put them on efficiency cores when other work competes,
+    // and every handoff then waits. They now ask for the main thread's class, as free threads (render, mixer) do.
+    // RECOMP_GUEST_THREADS_DEFAULT_CLASS=1 keeps the old default class.
+    if (!recomp_env("GUEST_THREADS_DEFAULT_CLASS"))
+        os_thread_prefer_performance();
     LOGW("sched: guest thread %u runs on a host thread of class %s", t->id, os_thread_class_name());
 
     g_sched_m.lock();

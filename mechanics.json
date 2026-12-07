@@ -216,6 +216,12 @@
    "group": "mods",
    "value": "removed from 961f166f1ae442c4.patch (read a stale pixel register c20)",
    "source": "port mods/core/nfsu/shaders/961f166f1ae442c4.patch, release 1.2.2 (negative / washed-out picture)"
+  },
+  {
+   "name": "guest thread priority class",
+   "group": "performance",
+   "value": "user-interactive for every guest thread (was default for baton threads)",
+   "source": "port kit/runtime/kernel32.cpp thread_host_main, release 1.2.3"
   }
  ]
 }
